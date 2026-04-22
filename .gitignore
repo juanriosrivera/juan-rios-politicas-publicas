@@ -1,0 +1,63 @@
+# macOS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local notes and scratch
+tmp/
+scratch/
+
+# Large raw media files
+content/raw_video_notes/**/*.mp4
+content/raw_video_notes/**/*.mov
+content/raw_video_notes/**/*.m4v
+content/raw_video_notes/**/*.avi
+content/raw_video_notes/**/*.mkv
+content/raw_video_notes/**/*.wav
+content/raw_video_notes/**/*.mp3
+content/raw_video_notes/**/*.aiff
+content/exports/**/*.mp4
+content/exports/**/*.mov
+content/exports/**/*.m4v
+content/exports/**/*.avi
+content/exports/**/*.mkv
+content/exports/**/*.wav
+content/exports/**/*.mp3
+content/exports/**/*.aiff
+videos/**/*.mp4
+videos/**/*.mov
+videos/**/*.m4v
+videos/**/*.avi
+videos/**/*.mkv
+videos/**/*.wav
+videos/**/*.mp3
+videos/**/*.aiff
+
+# Generated subtitle/editing files
+*.srt
+*.vtt
+*.prproj
+*.fcpxml
+*.drp
+
+# LaTeX / Overleaf build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+
+# Keep folder placeholders
+!content/raw_video_notes/.gitkeep
+!content/exports/.gitkeep
+!videos/.gitkeep
