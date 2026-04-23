@@ -347,3 +347,266 @@ Fonte:
 - Ideal duration: 45-60 segundos
 - CTA: "Siga se você quer acompanhar essa agenda aplicada ao Brasil."
 - Publication status: ideia
+
+## Discussão Subsequente
+
+Fonte adicional:
+
+- Transcript: `content/transcripts/2026-04-22_mvpf_from_1h38_whisper_tiny.txt`
+- Observação: transcrição automática com modelo `tiny`, ainda ruidosa. Usar para localizar temas e depois revisar o áudio original antes de publicar.
+- Timestamps abaixo são relativos ao recorte que começa em `1:38:00` no vídeo completo. Para timestamp absoluto aproximado, somar 1h38.
+
+## MVPF-021
+
+- Clip id: MVPF-021
+- Source talk: Discussão subsequente / MVPF
+- Source timestamp: recorte 0:15-2:49 / absoluto aprox. 1:38:15-1:40:49
+- Working title: Como explicar uma hipótese técnica para governo?
+- Core question: Como traduzir pressupostos técnicos, como o teorema do envelope, para interlocutores de política pública?
+- Hook: "O desafio não é só ter uma boa métrica. É explicar a hipótese por trás dela."
+- Main claim: Para uma ferramenta entrar no debate público, ela precisa ser tecnicamente correta e comunicável para gestores.
+- Mechanism: Conceitos como racionalidade, condições de envelope e custo líquido podem ser verdadeiros no modelo, mas precisam virar perguntas práticas.
+- Example: "Como eu explico na Fazenda que uma política não satisfaz as condições do teorema do envelope?"
+- Suggested slide/visual: Rosto + texto "Boa evidência também precisa ser explicável".
+- Edit notes: Este clip depende de resposta posterior; pode virar roteiro gravado novo, não necessariamente corte direto.
+- Ideal duration: 45-60 segundos
+- CTA: "Que conceito econômico você acha mais difícil de traduzir?"
+- Publication status: ideia
+
+## MVPF-022
+
+- Clip id: MVPF-022
+- Source talk: Discussão subsequente / MVPF
+- Source timestamp: recorte 2:49-4:00 / absoluto aprox. 1:40:49-1:42:00
+- Working title: MVPF serve para reformas grandes?
+- Core question: Uma metodologia marginal consegue lidar com reformas grandes, como mudanças pós-pandemia no Bolsa Família?
+- Hook: "Uma coisa é estudar uma mudança de 10%. Outra é mudar o desenho inteiro de um programa."
+- Main claim: MVPF é naturalmente marginal, mas a discussão levanta a necessidade de métodos para reformas grandes e intervalos de incerteza.
+- Mechanism: Reformas grandes mudam comportamento, elegibilidade, contexto e possivelmente a própria disposição a pagar.
+- Example: Bolsa Família saindo de valores baixos para benefícios de R$ 400 ou R$ 600.
+- Suggested slide/visual: Texto "reforma pequena vs reforma grande" com duas barras.
+- Edit notes: Conectar com clip MVPF-014 sobre o Bolsa Família de 2014 não ser o de hoje.
+- Ideal duration: 60-75 segundos
+- CTA: "Essa é uma das razões para atualizar estimativas ao longo do tempo."
+- Publication status: ideia
+
+## MVPF-023
+
+- Clip id: MVPF-023
+- Source talk: Discussão subsequente / MVPF
+- Source timestamp: recorte 4:00-5:17 / absoluto aprox. 1:42:00-1:43:17
+- Working title: Políticas não vivem isoladas
+- Core question: O ranking de políticas ignora complementaridades entre programas?
+- Hook: "Na vida real, Bolsa Família, mercado de trabalho, educação e previdência interagem."
+- Main claim: Avaliar políticas isoladamente é útil, mas incompleto quando políticas se complementam ou se substituem.
+- Mechanism: Uma mudança em uma política pode alterar comportamento, custos e valor de outras políticas.
+- Example: Bolsa Família interagindo com mercado de trabalho, seguro-desemprego, aposentadoria e assistência social.
+- Suggested slide/visual: Rede simples com políticas conectadas.
+- Edit notes: Bom para série de limitações. Evitar transmitir que o método "falha"; dizer que o escopo precisa ser claro.
+- Ideal duration: 60-75 segundos
+- CTA: "Política pública é sistema, não lista de programas."
+- Publication status: ideia
+
+## MVPF-024
+
+- Clip id: MVPF-024
+- Source talk: Discussão subsequente / MVPF
+- Source timestamp: recorte 5:23-7:31 / absoluto aprox. 1:43:23-1:45:31
+- Working title: O problema dos 8% discricionários
+- Core question: Como usar avaliação se quase todo o orçamento é rígido?
+- Hook: "Mesmo a melhor métrica esbarra em uma pergunta prática: o orçamento deixa escolher?"
+- Main claim: No Brasil, rigidez orçamentária e regras fiscais limitam a capacidade de realocar recursos com base em evidência.
+- Mechanism: Se grande parte do gasto é obrigatório, a disputa real pode ficar concentrada em uma parcela pequena do orçamento.
+- Example: Discussão sobre 92% de gasto rígido e disputa pelos 8% discricionários.
+- Suggested slide/visual: Pizza simples "rígido" versus "discricionário".
+- Edit notes: Conferir números antes de publicar; a transcrição é automática.
+- Ideal duration: 45-60 segundos
+- CTA: "Avaliação ajuda, mas não elimina restrições institucionais."
+- Publication status: ideia
+
+## MVPF-025
+
+- Clip id: MVPF-025
+- Source talk: Discussão subsequente / MVPF
+- Source timestamp: recorte 8:50-13:24 / absoluto aprox. 1:46:50-1:51:24
+- Working title: Nem o custo direto é sempre claro
+- Core question: Se custo líquido é difícil, o custo direto pelo menos é fácil?
+- Hook: "Às vezes a gente nem sabe medir bem o custo direto de uma política."
+- Main claim: O debate costuma tratar custo como dado, mas em políticas complexas, especialmente gasto tributário, medir o custo direto já é um problema.
+- Mechanism: Isenções, desonerações, setores afetados, projeções e dados administrativos incompletos dificultam a mensuração.
+- Example: Gasto tributário, Perse, desoneração da folha e DIRBI.
+- Suggested slide/visual: "Custo direto?" com exemplos de gasto tributário.
+- Edit notes: Excelente ponte com agenda brasileira. Precisa revisão fina de termos antes de publicar.
+- Ideal duration: 75-90 segundos
+- CTA: "Antes de discutir custo líquido, precisamos medir bem o custo direto."
+- Publication status: ideia
+
+## MVPF-026
+
+- Clip id: MVPF-026
+- Source talk: Discussão subsequente / MVPF
+- Source timestamp: recorte 13:24-16:28 / absoluto aprox. 1:51:24-1:54:28
+- Working title: Por que números do governo nem sempre convencem?
+- Core question: Por que estimativas oficiais podem ser recebidas com desconfiança?
+- Hook: "Um número pode ser tecnicamente bom e ainda assim não convencer o debate público."
+- Main claim: Quando uma métrica depende de hipóteses e estimações, a credibilidade institucional importa tanto quanto a técnica.
+- Mechanism: Medidas com elasticidades, produto potencial ou custo líquido podem ser questionadas se parecerem endógenas ao governo.
+- Example: Resultado fiscal estrutural e estimativas alternativas fora do governo.
+- Suggested slide/visual: "método + confiança institucional".
+- Edit notes: Clip ótimo para público de governo/jornalistas; manter tom institucional, sem ataque.
+- Ideal duration: 60-75 segundos
+- CTA: "Por isso instituições independentes e métodos transparentes importam."
+- Publication status: ideia
+
+## MVPF-027
+
+- Clip id: MVPF-027
+- Source talk: Discussão subsequente / MVPF
+- Source timestamp: recorte 16:52-18:01 / absoluto aprox. 1:54:52-1:56:01
+- Working title: O orçamento é anual, mas benefícios podem demorar
+- Core question: Como lidar com políticas que têm custo hoje e retorno no futuro?
+- Hook: "O orçamento fecha todo ano. Mas muitas políticas geram benefícios ao longo de décadas."
+- Main claim: Avaliação precisa trazer custos e benefícios futuros a valor presente, mas isso cria dificuldade prática para decisões orçamentárias anuais.
+- Mechanism: Benefícios de educação, infância e saúde podem aparecer no longo prazo; o orçamento, porém, exige decisão imediata.
+- Example: Políticas para crianças com efeitos futuros em renda e produtividade.
+- Suggested slide/visual: Linha do tempo "custo hoje / benefício futuro".
+- Edit notes: Conectar com MVPF-017 e com pergunta técnica sobre valor presente.
+- Ideal duration: 45-60 segundos
+- CTA: "Nem todo retorno importante cabe no ano fiscal."
+- Publication status: ideia
+
+## MVPF-028
+
+- Clip id: MVPF-028
+- Source talk: Discussão subsequente / MVPF
+- Source timestamp: recorte 22:29-27:01 / absoluto aprox. 2:00:29-2:05:01
+- Working title: Reformas grandes geram intervalos, não certezas
+- Core question: Como adaptar avaliação de bem-estar para reformas de grande escala?
+- Hook: "Quanto maior a reforma, menor a chance de uma estimativa pontual contar a história toda."
+- Main claim: Para reformas grandes, uma resposta honesta pode ser um intervalo de MVPF, não um número único.
+- Mechanism: Bounds permitem lidar com modelos mais gerais e reformas não infinitesimais, mas com mais incerteza.
+- Example: Resposta sobre o artigo do Bolsa Família e limites para reformas arbitrariamente grandes.
+- Suggested slide/visual: Faixa de intervalo em vez de ponto.
+- Edit notes: Bom para credibilidade metodológica. Evitar "bounds"; dizer "limites".
+- Ideal duration: 60-75 segundos
+- CTA: "Rigor também é saber quando dar intervalo em vez de ponto."
+- Publication status: ideia
+
+## MVPF-029
+
+- Clip id: MVPF-029
+- Source talk: Discussão subsequente / MVPF
+- Source timestamp: recorte 24:18-27:01 / absoluto aprox. 2:02:18-2:05:01
+- Working title: De onde vem o dinheiro?
+- Core question: Por que o financiamento da expansão importa para o efeito de bem-estar?
+- Hook: "Expandir uma política é só metade da pergunta. A outra é: de onde veio o dinheiro?"
+- Main claim: O impacto de bem-estar depende também da política que financia a expansão: imposto, dívida ou corte de outro gasto.
+- Mechanism: Tirar recursos do SUS, aumentar dívida ou elevar imposto têm efeitos de bem-estar diferentes.
+- Example: Expansão do Bolsa Família financiada por dívida pública ou redução de outro programa.
+- Suggested slide/visual: "Gastar aqui" conectado a "financiar como?"
+- Edit notes: Este é um dos melhores clips da discussão; gravar como fala nova, não depender do corte.
+- Ideal duration: 60-75 segundos
+- CTA: "Toda expansão tem uma fonte de financiamento, explícita ou implícita."
+- Publication status: ideia
+
+## MVPF-030
+
+- Clip id: MVPF-030
+- Source talk: Discussão subsequente / MVPF
+- Source timestamp: recorte 27:25-34:57 / absoluto aprox. 2:05:25-2:12:57
+- Working title: Como atualizar um MVPF antigo?
+- Core question: Como usar evidência de 2014 para uma política de 2026?
+- Hook: "Não dá para usar automaticamente o MVPF de uma política antiga como se o mundo não tivesse mudado."
+- Main claim: A ideia é prever o MVPF futuro usando heterogeneidade: quem será afetado, onde essas pessoas estão e quais evidências históricas se parecem mais com esse grupo.
+- Mechanism: Combinar efeitos causais históricos com características de famílias que seriam afetadas por uma expansão futura.
+- Example: Expansão hipotética do Bolsa Família de R$ 600 para R$ 650 e mudança do critério de elegibilidade.
+- Suggested slide/visual: "evidência passada + público afetado hoje = previsão".
+- Edit notes: Forte, mas técnico. Usar roteiro gravado e visual simples.
+- Ideal duration: 75-90 segundos
+- CTA: "Boa avaliação precisa olhar para o passado sem ficar presa nele."
+- Publication status: ideia
+
+## MVPF-031
+
+- Clip id: MVPF-031
+- Source talk: Discussão subsequente / MVPF
+- Source timestamp: recorte 34:57-36:45 / absoluto aprox. 2:12:57-2:14:45
+- Working title: O que os gastos revelam sobre pesos sociais?
+- Core question: O orçamento revela os pesos de bem-estar implícitos do governo?
+- Hook: "O orçamento também revela prioridades, mesmo quando elas não são ditas em voz alta."
+- Main claim: É possível inferir pesos implícitos nas escolhas do governo, mas isso não substitui os pesos que a sociedade escolheria normativamente.
+- Mechanism: Comparar alocação observada com MVPFs pode revelar quem o orçamento prioriza.
+- Example: Literatura que compara pesos escolhidos pelo governo e preferências da sociedade nos Estados Unidos.
+- Suggested slide/visual: "pesos do governo" versus "pesos da sociedade".
+- Edit notes: Bom para público mais sofisticado; deixar claro que é diagnóstico, não justificativa.
+- Ideal duration: 60-75 segundos
+- CTA: "O orçamento não é só contabilidade. É prioridade revelada."
+- Publication status: ideia
+
+## MVPF-032
+
+- Clip id: MVPF-032
+- Source talk: Discussão subsequente / MVPF
+- Source timestamp: recorte 37:21-39:17 / absoluto aprox. 2:15:21-2:17:17
+- Working title: O limite ético da métrica
+- Core question: Uma métrica de bem-estar pode virar uma tecnologia perigosa?
+- Hook: "Toda métrica poderosa precisa de limites éticos."
+- Main claim: MVPF ajuda a organizar escolhas, mas não deve apagar direitos, proteção a minorias e decisões constitucionais.
+- Mechanism: Pesos de bem-estar e preferências majoritárias podem não proteger suficientemente grupos vulneráveis.
+- Example: Comparar políticas para crianças e idosos ou políticas universais de saúde e educação.
+- Suggested slide/visual: "métrica não substitui direitos".
+- Edit notes: Clip excelente para confiança pública; precisa ser muito cuidadoso e não defensivo.
+- Ideal duration: 60-90 segundos
+- CTA: "Rigor econômico não dispensa limites democráticos e jurídicos."
+- Publication status: ideia
+
+## MVPF-033
+
+- Clip id: MVPF-033
+- Source talk: Discussão subsequente / MVPF
+- Source timestamp: recorte 39:17-40:10 e 45:40-47:13 / absoluto aprox. 2:17:17-2:18:10 e 2:23:40-2:25:13
+- Working title: Benefícios futuros entram como valor presente
+- Core question: Como o MVPF lida com benefícios intertemporais?
+- Hook: "Quando uma política melhora a vida de uma criança, parte do benefício só aparece muitos anos depois."
+- Main claim: Benefícios e custos futuros devem ser trazidos a valor presente para entrar no MVPF.
+- Mechanism: Renda futura, arrecadação futura e custos futuros são descontados ao longo do tempo.
+- Example: Educação infantil aumentando produtividade e renda ao longo da vida.
+- Suggested slide/visual: Linha do tempo com desconto para valor presente.
+- Edit notes: Este clip pode complementar MVPF-017.
+- Ideal duration: 60-75 segundos
+- CTA: "Política pública boa muitas vezes exige olhar além do ano fiscal."
+- Publication status: ideia
+
+## MVPF-034
+
+- Clip id: MVPF-034
+- Source talk: Discussão subsequente / MVPF
+- Source timestamp: recorte 47:40-48:13 / absoluto aprox. 2:25:40-2:26:13
+- Working title: Quando duas políticas mudam juntas
+- Core question: Dá para calcular MVPF separado quando duas políticas mudam ao mesmo tempo?
+- Hook: "Se duas políticas mudam ao mesmo tempo, separar seus efeitos pode ser impossível sem hipóteses fortes."
+- Main claim: Quando reformas acontecem juntas, o que se identifica diretamente pode ser o MVPF da mudança conjunta.
+- Mechanism: Sem variação separada ou estrutura adicional, não dá para atribuir efeito limpo a cada política.
+- Example: Bolsa Família mudando ao mesmo tempo que outra política não contributiva.
+- Suggested slide/visual: Duas alavancas mudando juntas.
+- Edit notes: Bom para explicar identificação sem usar jargão.
+- Ideal duration: 45-60 segundos
+- CTA: "Às vezes a pergunta certa é sobre o pacote de políticas, não uma política isolada."
+- Publication status: ideia
+
+## MVPF-035
+
+- Clip id: MVPF-035
+- Source talk: Discussão subsequente / MVPF
+- Source timestamp: recorte 48:33-49:49 / absoluto aprox. 2:26:33-2:27:49
+- Working title: Como medir disposição a pagar de crianças?
+- Core question: Como avaliar políticas para beneficiários que não escolhem diretamente, como crianças?
+- Hook: "Uma criança não escolhe participar de uma política pública. Então como medir o valor para ela?"
+- Main claim: Na prática, muitas avaliações usam o aumento de renda futura como medida de disposição a pagar, trazida a valor presente.
+- Mechanism: Se a política aumenta produtividade e renda ao longo da vida, esse ganho monetário futuro entra como valor estimado.
+- Example: Políticas de primeira infância e educação.
+- Suggested slide/visual: Criança hoje -> adulto com renda futura maior.
+- Edit notes: Mostrar que é uma solução imperfeita, não uma verdade final.
+- Ideal duration: 60-75 segundos
+- CTA: "Esse é um dos desafios mais difíceis em avaliar políticas para infância."
+- Publication status: ideia
