@@ -1,0 +1,3804 @@
+1
+00:00:00,000 --> 00:00:02,000
+e abrir a discussão.
+
+2
+00:00:15,000 --> 00:00:29,960
+Então, obrigado a rua pela apresentação e primeiro para abenizar e dizer que, enfim, a apresentação mostra de fato um trabalho rigoroso e um trabalho formalmente também bem
+
+3
+00:00:29,960 --> 00:00:59,920
+tem elegante em termos de essas modelagens. Então, acredito, para abenizar, falar com a reticência do começar que você estava formando, mas eu dei um desafio e para ele, porque ele explicou uma coisa aqui, enfim, não me lembro muito bem-cora, eu pergunto, mas ele falou aí, aqui é porque todos as condições do Teorão de Invelop são setes feitas, aí eu falei aí, o meu desafio para você então é você traduzir isso para mim para levar para os meus interlocutores, como é que eu falo lá na fazenda,
+
+4
+00:00:59,960 --> 00:01:29,960
+que determinada política não é boa, porque ela não satisfaz as condições do Teorão de Invelop. Mas bem, acho que eu vou falar mais nesse sentido algumas dúvidas que eu tinha já foram soluções mais ao longo da apresentação. Vou trazer um pouco dessa talvez de uma visão mais prática mesmo, e aí, enfim, de alguém que também, já trabalhou um pouco em isso, dava aula sobre isso, brinco que depois que eu vou estar para a universidade, eu vou precisar fazer outro curso porque estou esquecendo tudo, mas,
+
+5
+00:01:29,960 --> 00:01:55,960
+trazer uma visão mais prática das experiências de governo e na espéria, para a gente pensar um pouco, ou a viabilidade de emprego desse tipo de metodologia, eu acho que a gente tá longe disso, mas acho que, enfim, é importante a gente conversar e entender um pouco a viabilidade da gente de fato como você disse,
+
+6
+00:01:55,960 --> 00:02:25,960
+aí, ter decisões de política pública mais baseadas em endados e assim por diante. Não que se não seja feito a cada setorial faz muito seu trabalho de, por exemplo, acompanhava bastante trabalho lá do MDS e, principalmente, quando o leitista tava lá também, no cadinho único, eu acho que cada setorial faz bem o seu trabalho ali, talvez o nosso papel ali, o meu papel, em centro de governo, estejam um pouco mais afastado disso, inclusive, mas eu acho que até mesmo nesses momentos de decisão, como em
+
+7
+00:02:25,960 --> 00:02:49,960
+formas, como em decisões de alocação essa mentária, é importante que a gente tivesse de fato, um instrumental mais robusto desse tipo de informação, mas eu vou colocar algumas questões em mais metodológicas e nesse sentido de, em tempo de aplicabilidade.
+
+8
+00:02:49,960 --> 00:03:19,800
+Em termos metodológicos, eu acho que uma questão importante e até que tava, por como eu ter cometido isso aqui agora é, por exemplo, a metodologia, ela tá falando ali de uma variação marginal, né, pequena ali, num caso que você fez do estudo de 10%, mas quando a gente pensa, às vezes, em reformas maiores, a gente já tem dificuldade de aplicar. Então, se a gente vou pensar até a própria mudança do bolsa, depois, a mudança de 2017 ela é bem mudulada ali para aplicar um
+
+9
+00:03:19,800 --> 00:03:29,800
+primeiro desse tipo, mas se a gente for pensar mudança, posso pandemia, eu pelo menos queria te ouvir um pouco sobre isso, mas não vejo muitas condições da gente pensar como aplicar essa metodologia,
+
+10
+00:03:29,800 --> 00:03:41,800
+para mudança de magnitude de desenho do bolsa, posso pandemia, né, muda e para, sei lá, quando que tava em 2019, não me lembro valor específico, você lembra?
+
+11
+00:03:41,800 --> 00:03:58,800
+Se a gente vai ali para uma escada de 400, depois seiscentos, né, e, enfim, seiscentos, depois 400, depois seiscentos. Então, aí já não estamos falando mais uma mudança marginal, que entender-se como lidar com essas questões, né?
+
+12
+00:03:58,800 --> 00:04:07,800
+Acho que tem uma questão metodológica também de interação entre políticas, né, eu acho que o método ele vai tratar, se for um pouco disso, ele trata cada política ali isoladamente.
+
+13
+00:04:07,800 --> 00:04:37,640
+Fície ali na verdade, né, de tudo bem difícil, ele tem uns de cada política e arranqueá-las, mas assim, se a gente for pensar o bolsa, ele vaienterar de comercial de trabalho, seguro de emprego, vai interejar com o apantadoria, educação, com, enfim, demanda o corassistencia simple diante, e aí o arranqueamento talvez, ele ignora essas complementariedades, né, e talvez até mesmo subjetuirções,
+
+14
+00:04:37,640 --> 00:04:42,680
+Então, acho que é um ponto que, enfim, seria interessante ouvir também como considerar
+
+15
+00:04:42,680 --> 00:04:45,680
+que, de fato, a gente tem um acaboso de políticas que não são as olágas.
+
+16
+00:04:45,680 --> 00:04:49,960
+Então, se a gente tiver tudo bem, de esposa da alias, ele tinha essa polícia no começo, né?
+
+17
+00:04:49,960 --> 00:04:54,200
+A gente pode pensar uma política isolada, entender do seu benefício e ranteá-la.
+
+18
+00:04:54,200 --> 00:04:56,720
+Mas a gente, mas existe um acaboso completa, eu acho que é isso.
+
+19
+00:04:56,720 --> 00:04:59,080
+Acho que é importante a gente olhar para esse acaboso completo.
+
+20
+00:04:59,080 --> 00:05:00,960
+Até mesmo, quando a gente está discutindo reformos, né?
+
+21
+00:05:00,960 --> 00:05:05,640
+Quando a gente está discutindo mudanças, não dá para a gente olhar para o benefício isolado
+
+22
+00:05:05,640 --> 00:05:12,520
+e o seu benefício marginal, por exemplo, sem considerar esse acaboso, né, completo de políticas públicas.
+
+23
+00:05:12,520 --> 00:05:17,160
+Então, queria entender um pouco como que o método poderia lidar um pouco com isso.
+
+24
+00:05:17,160 --> 00:05:23,560
+E aí, o terceiro ponto que aí, ele é talvez nem tanto métodológico, mas mais de aplicabilidade,
+
+25
+00:05:23,560 --> 00:05:27,920
+é a questão mesmo de nosso problema macro-fiscado, essa amenthário.
+
+26
+00:05:27,920 --> 00:05:34,960
+Então, Rodrigo Tebrinco, eu falo alguma coisa do assamento, eu falei, é o problema aqui,
+
+27
+00:05:34,960 --> 00:05:36,960
+não tenho essa amenpla local, né?
+
+28
+00:05:36,960 --> 00:05:46,480
+Então, não é em perra em que 92% do gasto, rígido, né, obrigatório, é difícil a gente
+
+29
+00:05:46,480 --> 00:05:51,640
+conseguir implementar esse tipo de métrica na decisão, porque basicamente se sobra muito pouco
+
+30
+00:05:51,640 --> 00:05:58,880
+para ser decidido, e se sobra muito pouco também, enfim, é uma luta, é sangrenta,
+
+31
+00:05:58,880 --> 00:06:01,960
+para eles por esses 8% de descrecionários, né?
+
+32
+00:06:02,920 --> 00:06:07,520
+E aí, é uma questão enfim, a gente sabe que a questão da região de nossa amenthário
+
+33
+00:06:07,520 --> 00:06:12,320
+é um problema, ela também enfim, daram de direitos, que são importantes, mas todo mundo, enfim,
+
+34
+00:06:12,320 --> 00:06:17,920
+do ponto de vista técnico aqui, a gente consegue de fato, né, a gente entende que é um problema
+
+35
+00:06:17,920 --> 00:06:22,760
+que hoje a gente tem que lidar e que dificulta essa escolha, essa locação da amenthária,
+
+36
+00:06:22,760 --> 00:06:29,800
+mais guiada por dados, mais guiada por métricas, por instrumentos desse tipo.
+
+37
+00:06:29,800 --> 00:06:35,480
+Então, acho que assim, a gente tem um grande desafio aqui, que é de fato, a rede dezoça-mentária,
+
+38
+00:06:35,480 --> 00:06:40,080
+e mesmo aí, regras fiscais, enfim, talvez também o refeito disso, por exemplo, também, porque
+
+39
+00:06:40,080 --> 00:06:44,560
+a metodologia e aí, falando mais plúnevis metodológico, ela é marginal, né, mas a gente não
+
+40
+00:06:44,560 --> 00:06:48,120
+não tá, enfim, não tá colocando a resesãoça-mentária ali, correto?
+
+41
+00:06:48,120 --> 00:06:54,120
+Sabe a forma, pelo que eu não falei isso, é, mas de certa forma, você pode colocar, mas até
+
+42
+00:06:54,120 --> 00:06:59,160
+me falar disso, pra eu te respondir, mas, mas, mas, mas, mas, mas, mas é, enfim, considerando,
+
+43
+00:06:59,160 --> 00:07:03,200
+que, né, esse que eu falei, o jeito que, é, se não tem a resesãoça-mentária, a
+
+44
+00:07:03,200 --> 00:07:07,400
+gente tá falando de, né, um aumento marginal, mas aí, e aí, eu as efeitos que,
+
+45
+00:07:07,400 --> 00:07:11,520
+isso, por exemplo, pode ter sobre uma regras fiscaus, sobre o custo da dívida, sobre
+
+46
+00:07:11,520 --> 00:07:17,400
+enfim, né, toda questão de, de, de, de, de, enfim, essas, esses outros efeitos que a gente
+
+47
+00:07:17,400 --> 00:07:23,480
+discusse muito aí, e, em macro, fiscaus, é, então, principalmente, é isso.
+
+48
+00:07:23,480 --> 00:07:29,320
+Eu acho que temos de Brasil, gente, é, é, um metodologia que tem dificuldades de se aplicada
+
+49
+00:07:29,320 --> 00:07:31,680
+por conta da região de excementário.
+
+50
+00:07:31,680 --> 00:07:37,360
+É, deixa, que eu falão um pouco, e aí, tem um do ponto de vista mais métodológico,
+
+51
+00:07:37,360 --> 00:07:40,700
+você falou muito bem, é grande questão dos pesos de bem-estar, né, da função de bem
+
+52
+00:07:40,700 --> 00:07:44,560
+está social, quando eu dava ao locento e que falava também dessa dificuldade.
+
+53
+00:07:44,560 --> 00:07:48,840
+É, e aí, acho que aqui está um ponto central, assim, eu acho que de certa forma, a
+
+54
+00:07:48,840 --> 00:07:53,200
+eleição, uma plataforma vituriosa, a gente até, assim, imagine que é, eleição da
+
+55
+00:07:53,200 --> 00:07:58,020
+aquela diretriz, do que é que é que é a função de bem-estar? O que está sendo priorizado ali?
+
+56
+00:07:58,020 --> 00:08:03,560
+Então, se a população volta numaagem da mais, de esquerda, mais distributiva, então, ela
+
+57
+00:08:03,560 --> 00:08:09,820
+tem uma preferência maior por redistribuição. Mas, assim, acho que, atualmente, está difícil
+
+58
+00:08:09,820 --> 00:08:16,960
+da gente fazer também essas conclusões, porque é um desafíncido para a gente, mesmo dentro do
+
+59
+00:08:16,960 --> 00:08:22,200
+governo, entender preferências. Então, acho que temos uma questão aqui que é um problema
+
+60
+00:08:22,200 --> 00:08:27,320
+clássico da teórico, que a gente, quando vai dar aula, sabe disso e explica isso muito bem.
+
+61
+00:08:27,320 --> 00:08:32,880
+Mas, que, do ponto de vista de aplicabilidade também, é bem difícil e fiquei interessada
+
+62
+00:08:32,880 --> 00:08:37,280
+assim, o que é que, enfim, como que poderia ser cisáveis, a boa ideia para isso, é
+
+63
+00:08:37,280 --> 00:08:42,880
+viabilidade, porque eu acho que seria, de fato, bem interessante, apesar de achar que seja difícil.
+
+64
+00:08:42,880 --> 00:08:50,560
+Sobre a parte de cursos, mais especificamente, tem um ponto importante. A gente, às vezes,
+
+65
+00:08:50,560 --> 00:08:54,880
+da metodologia, foca muito no benefício, que eu acho que é o que, implicitamente, a gente
+
+66
+00:08:54,880 --> 00:08:58,760
+entende que é o mais difícil de mensurar, qual é o benefício de qual, né, vai causar o benefício
+
+67
+00:08:58,760 --> 00:09:05,560
+causal da política, qual impacto de fato, as relações causais. Mas, até os custos, mesmo
+
+68
+00:09:05,560 --> 00:09:09,160
+não, tá falando com os seus líquidos, mas o custo real da política, às vezes, a gente
+
+69
+00:09:09,160 --> 00:09:18,880
+não sabe muito bem. E aí, enfim, o cuja implementação, custo de negociação ter federativa,
+
+70
+00:09:18,960 --> 00:09:25,480
+o custo de tempo, mesmo, da brocassia, de cê, a traînamentos. Então, isso não é muito claro,
+
+71
+00:09:25,480 --> 00:09:30,480
+por exemplo, quando a gente vai discutir, inclusive, enfim, o custo mesmo, todo o nosso aparato
+
+72
+00:09:30,480 --> 00:09:37,440
+ali, de políticas sociais, é bem difícil determinar mesmo o custo direto, né, e aí,
+
+73
+00:09:37,440 --> 00:09:41,320
+eu acho que talvez a pesquisa poderia ir, também, se se degroçar um pouco sobre isso,
+
+74
+00:09:41,320 --> 00:09:44,920
+eu acho que, para isso, precisa ter dados, obviamente, então, acho que esse é o grande ponto,
+
+75
+00:09:44,920 --> 00:09:52,400
+é, é, a gente tem o mecanismos, né, de dados administrativos de alta qualidade, eu acho que
+
+76
+00:09:52,400 --> 00:09:57,120
+esse é um ponto que você resta, o que é muito importante, mas eu vejo de dificuldade da
+
+77
+00:09:57,120 --> 00:10:02,960
+gente estimar com os reais de política, mesmo, para quem tá dentro do governo. E isso,
+
+78
+00:10:02,960 --> 00:10:06,760
+nem, não tô nem, eu tô falando, tô pensando até mais, as políticas de gás direto,
+
+79
+00:10:06,760 --> 00:10:11,040
+que é mais explícito, mas a gente vai pra gasto tributário, por exemplo, que são políticas
+
+80
+00:10:11,040 --> 00:10:16,200
+públicas, né, aqui tem um grande problema, a gente vê o exemplo, por exemplo, da gente não
+
+81
+00:10:16,200 --> 00:10:20,600
+sabers de fato, qual é, magnitude do gasto tributário no Brasil. Hoje a gente chega mais perto,
+
+82
+00:10:20,600 --> 00:10:23,960
+talvez, com os instrumentos que foram sendo criadas, a partir de a professualmente, da
+
+83
+00:10:23,960 --> 00:10:29,000
+administrativos, com a deirbe, por exemplo, o que é recita federal criou, mas, antes da deirbe, a
+
+84
+00:10:29,000 --> 00:10:32,800
+gente tinha, a gente viu, por exemplo, quando foi colocar o texto do limite do pésso, a gente
+
+85
+00:10:32,800 --> 00:10:36,800
+viu o que ninguém sabia, quando se gastava com pésso, porque quando foi acompanhar mesmo,
+
+86
+00:10:36,800 --> 00:10:42,100
+o que era, enfim, o tento era pra ser atingido, sei lá, em 1 ano, em 2 anos foi atingido de
+
+87
+00:10:42,100 --> 00:10:48,360
+meses. O caste é do tarde do étio ao directoria, porque a gente quer de gasto tributário,
+
+88
+00:10:48,360 --> 00:10:52,460
+que você deixa de arrecadar, por exemplo, se eu deu uma, a zona era tão, a zona era
+
+89
+00:10:52,460 --> 00:11:00,040
+são de saúde, no IPF, são políticas públicas, mesmo, né, então a gente vai dar um
+
+90
+00:11:00,040 --> 00:11:05,360
+O Sudão Sudén e, por exemplo, né, e isso faz isso, tá em algum lugar,
+
+91
+00:11:05,360 --> 00:11:07,980
+você está atas a receita, né? Não, não, não está a receita.
+
+92
+00:11:07,980 --> 00:11:12,460
+Isto deixa de até, não. É, tem obrigatoriedade de todo o ano, a receita
+
+93
+00:11:12,460 --> 00:11:16,160
+vai nas pessoas sanitárias, elas publicam, o demonstrativo de gastroibutários.
+
+94
+00:11:16,160 --> 00:11:21,120
+São projeções, da passada sei lá, uns três anos, dois anos, para ter uns dois anos,
+
+95
+00:11:21,120 --> 00:11:24,760
+para ter o efetivo, tá? Mas ainda assim, são projeções.
+
+96
+00:11:24,760 --> 00:11:28,240
+A gente não entende muito bem, ainda não, a gente não tem boas metodologias,
+
+97
+00:11:28,240 --> 00:11:32,240
+para conseguir mensurar o custo direto daquela política.
+
+98
+00:11:32,240 --> 00:11:36,600
+A díbe que agora é um mecanismo instrumento de acompanhamento em tempo real,
+
+99
+00:11:36,600 --> 00:11:40,060
+ela me parece a próxima mais.
+
+100
+00:11:40,060 --> 00:11:44,360
+Porque, de fato, ela trouxe ali uma magnitud de que a gente desconhecia de gastroibutários.
+
+101
+00:11:44,360 --> 00:11:48,280
+Então, quando você vê, por exemplo, e aí bem-fim, para a gente,
+
+102
+00:11:48,280 --> 00:11:51,920
+se você, se você vai me dar de até, o último, tá falando que, em 2005,
+
+103
+00:11:51,920 --> 00:11:55,280
+a gente tem lá 400 bilhões de gastroibutários.
+
+104
+00:11:55,280 --> 00:12:00,680
+A díbe hoje mostra que isso é bem maior, só que ela ainda não pega a totalidade,
+
+105
+00:12:00,680 --> 00:12:04,960
+a magnitud, eu acho que ainda é uma ferramenta que está em construção.
+
+106
+00:12:04,960 --> 00:12:09,840
+Então, por exemplo, eu tô falando de uma política pública que eu não sei te dizer,
+
+107
+00:12:09,840 --> 00:12:14,080
+qual é o custo direto dela, né, nem o custo líquido não, o custo direto.
+
+108
+00:12:14,080 --> 00:12:19,560
+Então, acho que a gente precisa, enfim, acho que também é uma questão mais prática
+
+109
+00:12:19,560 --> 00:12:25,000
+para o seto público mais na academia, também a gente poderia pensar um pouco mais sobre isso.
+
+110
+00:12:25,200 --> 00:12:28,200
+São exemplo, por exemplo, também, desoneração da folha.
+
+111
+00:12:28,200 --> 00:12:31,640
+Quando a gente foi fazendo estudo, desoneração da folha, na época da discussão médica,
+
+112
+00:12:31,640 --> 00:12:35,360
+da finalização do programa, da tentativa, lá, que a gente de finalização do programa,
+
+113
+00:12:35,360 --> 00:12:39,640
+de desoneração da folha, e que foi, né, que teve sucesso, enfim, depois de muita luta,
+
+114
+00:12:39,640 --> 00:12:42,360
+tá tendo feizal, te agora, para acabar.
+
+115
+00:12:42,360 --> 00:12:45,440
+É, a gente descobriu que com base na diversidade dação,
+
+116
+00:12:45,440 --> 00:12:51,200
+uma gente não sabe, a gente não sabia muito bem quem era o seto impactado.
+
+117
+00:12:51,200 --> 00:12:54,720
+Então, a gente teve que fazer estimação de quais setores,
+
+118
+00:12:54,800 --> 00:12:57,800
+está um impactado, estava lá na leite, não há os NSM, etc.
+
+119
+00:12:57,800 --> 00:13:01,960
+Mas a gente teve que fazer todo um processo de estimação para entender quais eram setores
+
+120
+00:13:01,960 --> 00:13:04,320
+econômicos impactados.
+
+121
+00:13:04,320 --> 00:13:09,480
+Então, enfim, para trazer esse problema, eu acho que é um problema menor para o gajireto,
+
+122
+00:13:09,480 --> 00:13:12,640
+mas é um problema grande para o gás tributar, etc.
+
+123
+00:13:12,640 --> 00:13:18,280
+Ok, estimar a custos líquidos aí com os custos líquidos completos, aí,
+
+124
+00:13:18,280 --> 00:13:19,280
+aí uma pergunta.
+
+125
+00:13:19,280 --> 00:13:24,160
+Então, eu entendi que, nessa melodia, assistima, custos líquidos, correto?
+
+126
+00:13:24,160 --> 00:13:26,840
+Sim, é o que você dá de para trás disso lá.
+
+127
+00:13:26,840 --> 00:13:27,840
+Exatamente.
+
+128
+00:13:27,840 --> 00:13:33,240
+E aí, eu acho que para o seto público tem uma complexidade aqui disso, sem ter realizado.
+
+129
+00:13:33,240 --> 00:13:41,560
+A gente, em geral, trabalha muito com o custo direto, enfim, tem a confiança,
+
+130
+00:13:41,560 --> 00:13:44,120
+em relação a trabalhar, com o custo direto,
+
+131
+00:13:44,120 --> 00:13:48,040
+ou se você dá o custo direto em uma política ali, isso é, enfim, é o vido.
+
+132
+00:13:48,040 --> 00:13:51,800
+Não, não sou o vido, mas no ponto de vista até mesmo de decisões.
+
+133
+00:13:51,800 --> 00:13:55,080
+Mas trabalhar com essas métricas de custos líquidos por implicarem, por exemplo,
+
+134
+00:13:55,080 --> 00:13:57,520
+efeitos, estimações, etc.
+
+135
+00:13:57,520 --> 00:14:02,520
+É bem difícil, inclusive, isso é considerado fora, tá?
+
+136
+00:14:02,520 --> 00:14:04,840
+Então, por exemplo, vou dar um exemplo.
+
+137
+00:14:04,840 --> 00:14:09,800
+Por isso que, acho que às vezes talvez a metodologia funcionaria mais como um banco de dados,
+
+138
+00:14:09,800 --> 00:14:19,960
+para oferecer pro gestor ali, né, a, a, a, a, a, o subsídio do que é de fato uma coisa
+
+139
+00:14:19,960 --> 00:14:23,640
+sem ter realizada dentro do governo para que ele pudesse fazer.
+
+140
+00:14:23,640 --> 00:14:28,120
+Por exemplo, eu vou dar um exemplo lá na espera, we calcula o, a gente me insureu
+
+141
+00:14:28,120 --> 00:14:30,440
+restado fiscal estrutural.
+
+142
+00:14:30,440 --> 00:14:34,120
+Pras ou pra estimar o estat seal?
+
+143
+00:14:34,120 --> 00:14:38,720
+A gente tem que fazer, ali Dang Timass, тем potencial, a gente estima.
+
+144
+00:14:38,720 --> 00:14:44,520
+A gente estima, a edad, a rahé Summit, a razão à pretty Morocco 이� soakrira,
+
+145
+00:14:44,520 --> 00:14:45,160
+e assimpudiante.
+
+146
+00:14:45,160 --> 00:14:49,000
+Landsatamente por envolver esses elementos.
+
+147
+00:14:49,000 --> 00:14:56,120
+O número que sai do governo não é muito considerado fora do governo.
+
+148
+00:14:56,120 --> 00:15:01,000
+E aí, você tem outras instituições fora do governo que vão mensurar aquele número.
+
+149
+00:15:01,000 --> 00:15:04,680
+E que às vezes, assim, vai muito honestamente aqui de pra vocês.
+
+150
+00:15:04,680 --> 00:15:07,400
+Forma toda a lojinha que a gente reformula com o costorista,
+
+151
+00:15:07,400 --> 00:15:09,960
+com a costoria da FGV e assim por diante.
+
+152
+00:15:09,960 --> 00:15:15,080
+Eu posso dizer que a gente tem uma medida de poder potencial bem melhor do que está sendo estimado no mercado,
+
+153
+00:15:15,080 --> 00:15:22,840
+com toda a honestidade possível, é uma metodologia de estimação de elestidades muito criteriosas,
+
+154
+00:15:22,840 --> 00:15:25,480
+então, não foi nem, não foi a gente que inventou.
+
+155
+00:15:25,480 --> 00:15:33,320
+E ainda assim, uma vez que a fora, você tem outros setores, outros agentes divulgando um número diferente,
+
+156
+00:15:33,320 --> 00:15:37,720
+por envolver estimações, a do governo ela já passa não ser confiável, entendeu?
+
+157
+00:15:37,720 --> 00:15:44,280
+Então, há uma dificuldade dessa endogenidade, enfim, de você incorporar métodos,
+
+158
+00:15:44,280 --> 00:15:48,280
+endogenamente, e esse número se é tratado com confiável.
+
+159
+00:15:48,280 --> 00:15:51,400
+Então, assim, não é um desafio que eu vejo que, enfim,
+
+160
+00:15:51,400 --> 00:15:56,840
+que a gente tem dificuldade de lidar, mas que eu vejo solução para isso,
+
+161
+00:15:56,840 --> 00:16:03,000
+que é de fato a gente ter, por exemplo, e peia que a gente ter na instituições que são mais exógenas
+
+162
+00:16:03,000 --> 00:16:05,240
+para mensurar esses números.
+
+163
+00:16:05,240 --> 00:16:09,640
+Mas isso é difícil, às vezes, você vai falar um número que depende de estimações para o pral da gestão,
+
+164
+00:16:09,640 --> 00:16:14,280
+por exemplo, para além de ter a dificuldade às vezes do entendimento,
+
+165
+00:16:14,280 --> 00:16:19,080
+do que que significa aquele número, é difícil explicar a pipotencial, é difícil explicar, enfim.
+
+166
+00:16:19,080 --> 00:16:24,760
+A também, a tela, essa é certa, não, mas isso não, esse envolve hipótese, esse envolve,
+
+167
+00:16:24,760 --> 00:16:28,680
+então, enfim, prefiro não ver esse número porque é isso.
+
+168
+00:16:28,680 --> 00:16:32,200
+Se eu falar lá, do Teoremundo Invelop, se eu falar lá, que o a gente é racional,
+
+169
+00:16:32,200 --> 00:16:35,400
+e que eu tenho hipótese reação analisação dentro daquele número ali,
+
+170
+00:16:35,400 --> 00:16:43,400
+e eu vou ter dificuldade de, enfim, de informar.
+
+171
+00:16:43,400 --> 00:16:47,960
+Então, é um ponto que é desafiador para quem está trabalhando lá dentro.
+
+172
+00:16:47,960 --> 00:16:52,920
+Eu entendo de modelos trabalhavam muito com a DC, antes,
+
+173
+00:16:52,920 --> 00:16:55,240
+o prínco também, que agora eu tenho que fazer com os de novo.
+
+174
+00:16:55,240 --> 00:17:01,880
+Mas, quando vem pro governo, achei que eu ia conseguir também que eu ia trabalhar com isso,
+
+175
+00:17:01,880 --> 00:17:05,880
+que eu ia fazer aquilo que eu estava fazendo lá fora, trazer algum departe, etc.
+
+176
+00:17:05,880 --> 00:17:09,000
+E eu trabalhei muito pouco isso, muito pouco mesmo.
+
+177
+00:17:09,000 --> 00:17:11,320
+Acho que há a menos espaço.
+
+178
+00:17:11,320 --> 00:17:16,920
+Do ponto de vista de problemas operacionais também, essa coisa do custo líquido, de, do o assamento
+
+179
+00:17:16,920 --> 00:17:21,800
+ele é anual, uma política dá o retorno às vezes ao longo do tempo.
+
+180
+00:17:21,800 --> 00:17:27,480
+Então, o Procauclau custo líquido dela, talvez o ano não seja suficiente.
+
+181
+00:17:27,480 --> 00:17:29,080
+E aí, como é que eu lido com isso?
+
+182
+00:17:29,080 --> 00:17:31,080
+A lei que eu uso já fiscal para mim também, ela é isso.
+
+183
+00:17:31,080 --> 00:17:33,960
+E não é gosterado, exatamente, na nossa leslação,
+
+184
+00:17:33,960 --> 00:17:37,000
+a gente só está falando de custo direto, né?
+
+185
+00:17:37,000 --> 00:17:41,000
+E aí, como lidar com essa questão do horizonte temporal de que políticas às vezes,
+
+186
+00:17:41,000 --> 00:17:43,960
+vão, né? Ou, dela, segue ali o assamento.
+
+187
+00:17:43,960 --> 00:17:47,560
+Ela, o efeito dela vai ser ao longo do tempo.
+
+188
+00:17:47,560 --> 00:17:50,920
+E aí, eu acho que isso traz um complicador adicional para a gente conseguir,
+
+189
+00:17:50,920 --> 00:17:52,840
+que é isso, o governo precisa fechar o assamento.
+
+190
+00:17:52,840 --> 00:17:58,040
+Então, a medida do custo líquido indireto, talvez ela não informe tanto
+
+191
+00:17:58,040 --> 00:18:01,000
+para a questão do assamento, né? Por conta disso.
+
+192
+00:18:01,000 --> 00:18:03,880
+Sobre os benefícios, eu acho que, nesse idade de microdaz administrativo,
+
+193
+00:18:03,880 --> 00:18:07,080
+você traz essa, essa, essa, nessa cidade é super importante.
+
+194
+00:18:07,080 --> 00:18:11,240
+Acho que essa pessoa que trabalhou muito nisso, e avançou, né?
+
+195
+00:18:11,240 --> 00:18:13,960
+Procegranzávamos a susproca de um único, por exemplo,
+
+196
+00:18:13,960 --> 00:18:15,720
+mas acho que a gente precisa avançar ainda tão longo,
+
+197
+00:18:15,720 --> 00:18:19,960
+também, para, de fato, o interoperabilidade dados.
+
+198
+00:18:19,960 --> 00:18:23,400
+E isso é importante para vocês que tão fora, mas é muito importante para a gente ficar dentro.
+
+199
+00:18:23,400 --> 00:18:26,280
+Eu posso dizer que esse governo avançou nisso,
+
+200
+00:18:26,280 --> 00:18:28,920
+mas ainda há um longo caminho para avançar,
+
+201
+00:18:28,920 --> 00:18:31,400
+e acho que isso é essencial,
+
+202
+00:18:31,400 --> 00:18:35,240
+indo mais para o final, para no mono-polisar aqui, né?
+
+203
+00:18:36,600 --> 00:18:39,000
+Uma coisa que, enfim, que eu fico pensando, que, às vezes,
+
+204
+00:18:39,000 --> 00:18:42,600
+também, talvez assim, eu sou entusiasto,
+
+205
+00:18:42,600 --> 00:18:44,920
+eu acho super importante ter uma medida como o desposão apagar,
+
+206
+00:18:44,920 --> 00:18:46,320
+só que achá-la difícil sem entendido,
+
+207
+00:18:46,320 --> 00:18:49,960
+sei, enfim, acho que é bem óbvio isso.
+
+208
+00:18:49,960 --> 00:18:53,080
+E aí, às vezes, eu fico pensando que, até mesmo, quando, enfim,
+
+209
+00:18:53,080 --> 00:18:55,640
+a gente vai para a teoria da escolhi social ali,
+
+210
+00:18:55,640 --> 00:18:57,880
+se a gente às vezes trabalha com métricas como,
+
+211
+00:18:57,880 --> 00:18:59,400
+que também depende de preferências,
+
+212
+00:18:59,400 --> 00:19:01,640
+mas que depende da função de bem-estar social,
+
+213
+00:19:01,640 --> 00:19:04,280
+mas, por exemplo, a obra é um país muito desigual,
+
+214
+00:19:04,280 --> 00:19:09,720
+então, a gente entende que toda política deveria ser analisado sobre o seu impacto distributivo.
+
+215
+00:19:09,720 --> 00:19:12,760
+Talvez, não seria, então, uma métrica mais fácil,
+
+216
+00:19:12,760 --> 00:19:15,240
+da gente utilizar do que, de fato,
+
+217
+00:19:15,240 --> 00:19:17,000
+da uma métrica mais micro-conométrica,
+
+218
+00:19:17,000 --> 00:19:18,760
+de disposição, pagar, e assim, por diante.
+
+219
+00:19:18,760 --> 00:19:21,720
+O pergunta que eu te faço, acho que as duas tem as duas são diferentes,
+
+220
+00:19:21,720 --> 00:19:24,840
+tem invalidade, tá, as duas, tem sua função.
+
+221
+00:19:24,840 --> 00:19:27,640
+Mas aí, penso que, até mesmo, é essa difícil,
+
+222
+00:19:27,640 --> 00:19:30,280
+porque, por exemplo, se eu to fazendo uma escolhaçamentária,
+
+223
+00:19:30,280 --> 00:19:33,560
+como que, enfim, é difícil dizer,
+
+224
+00:19:33,560 --> 00:19:35,960
+a Bolsa Família é super distributivo,
+
+225
+00:19:35,960 --> 00:19:38,360
+enfim, tem relevância distributiva,
+
+226
+00:19:38,360 --> 00:19:41,080
+mas aí, o investimento em 6 tênis,
+
+227
+00:19:41,080 --> 00:19:45,000
+e é difícil me ferre distributivo de um investimento em 6 tênis,
+
+228
+00:19:45,000 --> 00:19:47,800
+tecnologia, por exemplo, pelo menos no culto prazo.
+
+229
+00:19:47,800 --> 00:19:51,640
+Então, acho que só colocando aqui mais algumas questões,
+
+230
+00:19:51,640 --> 00:19:55,160
+e aí, é basicamente isso, a dificuldade
+
+231
+00:19:55,160 --> 00:19:57,640
+da complexidade operacional,
+
+232
+00:19:57,640 --> 00:20:00,840
+e esse traz muito bem que a questão da economia política mesmo, enfim,
+
+233
+00:20:00,840 --> 00:20:03,320
+acho que muitas vezes o gestor ele tem,
+
+234
+00:20:03,320 --> 00:20:07,160
+então, bem, ele tem o filho do rankingamento,
+
+235
+00:20:07,160 --> 00:20:11,000
+da ordenação, mas, politicamente, às vezes, enfim,
+
+236
+00:20:11,000 --> 00:20:13,160
+o processo para o processo é barrado,
+
+237
+00:20:13,160 --> 00:20:15,000
+não há como fazer escolhas.
+
+238
+00:20:15,000 --> 00:20:18,360
+Por exemplo, é, pensando que,
+
+239
+00:20:18,360 --> 00:20:21,640
+mas, na, na, na, na, no ajuste fiscal que teve, por exemplo,
+
+240
+00:20:21,640 --> 00:20:27,320
+é, recentemente, tem muita evidência de carbono, enfim,
+
+241
+00:20:27,320 --> 00:20:30,680
+tem suas, suas problemas, né, uma bonsalarial, tem seus problemas.
+
+242
+00:20:30,680 --> 00:20:34,200
+É, mais politicamente, é muito difícil, você,
+
+243
+00:20:34,200 --> 00:20:36,120
+ou a cabá, ou mudadra, acicamente,
+
+244
+00:20:36,120 --> 00:20:37,880
+uma política com uma bonsalarial.
+
+245
+00:20:37,880 --> 00:20:41,320
+Então, talvez, né, você vai mais nas micro-reformas,
+
+246
+00:20:41,320 --> 00:20:44,120
+como foi feito numa bonsalarial, do que, de fato,
+
+247
+00:20:44,120 --> 00:20:45,400
+na grande reforma que, neste caso,
+
+248
+00:20:45,400 --> 00:20:47,880
+vamos acabar com a bonsalarial, para colocar uma coisa no lugar,
+
+249
+00:20:47,880 --> 00:20:49,720
+porque, enfim, foi não só desse governo,
+
+250
+00:20:49,720 --> 00:20:50,680
+ou seja, a mesma gente tem desenho,
+
+251
+00:20:50,680 --> 00:20:52,600
+que vai quando se falou de a bonsalarial, enfim.
+
+252
+00:20:52,600 --> 00:20:54,360
+Grande-se é percussões políticas.
+
+253
+00:20:54,360 --> 00:20:57,160
+E aí, acho que, é esse é o principal ponto também,
+
+254
+00:20:57,160 --> 00:20:59,720
+até o metodogio super robuste, etc, enfim,
+
+255
+00:20:59,720 --> 00:21:01,720
+que tem suas dificuldades de operacionalização,
+
+256
+00:21:01,720 --> 00:21:04,360
+mas que está com bem na economia política,
+
+257
+00:21:04,360 --> 00:21:07,000
+é difícil ser aplicada, porque é no fundo, depois ali,
+
+258
+00:21:07,000 --> 00:21:08,520
+acho que o técnico ele vai orientar,
+
+259
+00:21:08,520 --> 00:21:11,400
+mas a decisão ali, né, no alto nível,
+
+260
+00:21:11,400 --> 00:21:13,640
+ela depende de vários fatores,
+
+261
+00:21:13,640 --> 00:21:15,880
+inclusive, principalmente, que eu acho aqui,
+
+262
+00:21:15,880 --> 00:21:18,600
+dessa escolha aí, de 8% de descrecionária,
+
+263
+00:21:18,600 --> 00:21:22,280
+luta sangrenda de setoriais,
+
+264
+00:21:22,280 --> 00:21:26,600
+na administério, por 8% do assamento, por exemplo, né,
+
+265
+00:21:26,600 --> 00:21:28,040
+e aí, o brinco, que eu,
+
+266
+00:21:28,040 --> 00:21:29,960
+você tem uma coisa que eu vou voltar para o setor público,
+
+267
+00:21:29,960 --> 00:21:31,640
+vou falar que é verdade, para os alunos,
+
+268
+00:21:31,640 --> 00:21:36,680
+é a teoria da brocracia, no caso de que, enfim,
+
+269
+00:21:36,680 --> 00:21:38,760
+é, cada gente, cada administério, principalmente,
+
+270
+00:21:38,760 --> 00:21:41,880
+ali aqueles que dependem de os assamentos cristonários,
+
+271
+00:21:42,120 --> 00:21:44,440
+é, ele tá ali tentando maximizar sua assamento,
+
+272
+00:21:44,440 --> 00:21:49,800
+então, muitas vezes, a questão do da eficácia,
+
+273
+00:21:49,800 --> 00:21:54,120
+da política, talvez, nessa locação,
+
+274
+00:21:54,120 --> 00:21:56,200
+muitas vezes ela pode ficar em segundo plano,
+
+275
+00:21:56,200 --> 00:22:00,120
+porque você tem ali também, né, um,
+
+276
+00:22:00,120 --> 00:22:02,120
+uma gente que tá tentando maximizar sua assamento,
+
+277
+00:22:02,120 --> 00:22:05,800
+ali, que tem muito pouco livre, é isso,
+
+278
+00:22:05,800 --> 00:22:09,880
+acho que eu queria colocar algumas questões mais práticas, mesmo.
+
+279
+00:22:10,520 --> 00:22:11,240
+A gente é...
+
+280
+00:22:11,240 --> 00:22:14,820
+偏 atacado, abriga-se para aqui.
+
+281
+00:22:14,820 --> 00:22:16,100
+Exけて, lembrar porque ela lembra?
+
+282
+00:22:16,100 --> 00:22:18,480
+abe, ele começa, respite, ri約.
+
+283
+00:22:18,480 --> 00:22:20,920
+Farte, Galóris, você está tungalichado e aí...
+
+284
+00:22:20,920 --> 00:22:23,840
+meu irmão dele é a beleza, beleza!
+
+285
+00:22:23,840 --> 00:22:29,840
+Era muito obrigado pelo primeiro outro dia,
+
+286
+00:22:29,840 --> 00:22:31,400
+você tem vários coisas
+
+287
+00:22:31,400 --> 00:22:32,960
+que eu acho que, é não sei, responder em aqui,
+
+288
+00:22:32,960 --> 00:22:35,300
+mas eu vou tentar falar um pouquinho sobre,
+
+289
+00:22:35,300 --> 00:22:39,180
+o que eu acho que, é...
+
+290
+00:22:39,180 --> 00:22:44,860
+algumas coisas para tentar resolver algumas das questões que se levantou e que te
+
+291
+00:22:44,860 --> 00:22:48,060
+fatos estavam fora do meu seminário que eu dei hoje.
+
+292
+00:22:48,060 --> 00:22:52,820
+Então, em particular, tendo os coisas que você falou que ficou muito feliz de escutar
+
+293
+00:22:52,820 --> 00:22:58,460
+esses perguntos porque elas motivaram alguns, alguns, os meus trabalhos recentes.
+
+294
+00:22:58,460 --> 00:23:03,060
+Em primeiro lugar, sobre essa questão das reformas que não são infinitesimas,
+
+295
+00:23:03,060 --> 00:23:06,140
+os argumentos que eu estou dando aqui são todos argumentos infinitesimas,
+
+296
+00:23:06,140 --> 00:23:11,140
+imaginais, de reformas pequenas, na realidade, a gente usa os reformas grandes.
+
+297
+00:23:11,140 --> 00:23:18,140
+Na verdade, esse artigo do Vôs Família, quando a nossa grande novação, na verdade,
+
+298
+00:23:18,140 --> 00:23:26,660
+é colocar limites no MPF, ou em vez de estimar o MPF, é duma para uma classe muito
+
+299
+00:23:26,660 --> 00:23:30,220
+mais geral, tanto de modelos, mais quanto de reformas, em particular, a gente mostra
+
+300
+00:23:30,220 --> 00:23:34,980
+que esses bons, esses limites, eles funcionam até quando os reformos são arbitrariamente
+
+301
+00:23:34,980 --> 00:23:35,980
+grandes.
+
+302
+00:23:35,980 --> 00:23:40,660
+Então, a gente já tem métodos para fazer sonários de bem-estar, para reformas que são de
+
+303
+00:23:40,660 --> 00:23:41,660
+largar de escala.
+
+304
+00:23:41,660 --> 00:23:45,800
+Isso a gente consegue fazer, é claro que a análise você é um pouco mais
+
+305
+00:23:45,800 --> 00:23:46,800
+imprecisa, né?
+
+306
+00:23:46,800 --> 00:23:50,940
+Se você vai ter o intervalo ao invés de um ponto só.
+
+307
+00:23:50,940 --> 00:23:54,820
+Outra coisa que eu acho que é uma disposição importantíssima, que estava fora,
+
+308
+00:23:54,820 --> 00:23:59,420
+que é a questão da restrição, ressammentária, lei de responsabilidade fiscal e como
+
+309
+00:23:59,420 --> 00:24:01,660
+essas coisas, em teragem, né?
+
+310
+00:24:01,660 --> 00:24:04,780
+E que tem até um pouco a ver com outra pergunta que você colocou também, que é essa
+
+311
+00:24:04,780 --> 00:24:07,540
+questão de como as políticas interagens entre elas.
+
+312
+00:24:07,540 --> 00:24:12,820
+E, então, deixa eu começar por essa segunda pergunta, porque para ela tem duas respostas,
+
+313
+00:24:12,820 --> 00:24:18,960
+sim, uma parte da, de como a gente vai pensar na interação entre as políticas, por exemplo,
+
+314
+00:24:18,960 --> 00:24:23,420
+bolsa família e SMS, quem pírica, né, que é um pouco de que eu falei que hoje, você
+
+315
+00:24:23,420 --> 00:24:27,740
+pensa na espossão de bolsa família e vê como que a expansão atinge a recaração
+
+316
+00:24:27,740 --> 00:24:28,740
+de SMS.
+
+317
+00:24:28,740 --> 00:24:32,100
+E isso a gente consegue fazer se a gente vea os dados para o Piatos, né?
+
+318
+00:24:32,300 --> 00:24:35,180
+Agora, tem uma outra questão que eu acho que é o que você está falando e que realmente
+
+319
+00:24:35,180 --> 00:24:41,300
+também fora do que eu falei hoje, que é que quando a gente vai pensar, tipo, numa expansão
+
+320
+00:24:41,300 --> 00:24:47,700
+do bolsa família, é, para a gente pensar no impacto de bem estar real da expansão na sociedade
+
+321
+00:24:47,700 --> 00:24:52,660
+brasileira, é, a gente precisa de entender de onde está vindo esse dinheiro.
+
+322
+00:24:52,660 --> 00:24:57,700
+Esse dinheiro está vindo de o aumento de renda ou está vindo de uma dimensão, no investimento
+
+323
+00:24:57,700 --> 00:25:01,780
+no SUS, por exemplo, essas coisas têm em pactos muito de distintos necessidades brasileira.
+
+324
+00:25:01,980 --> 00:25:07,800
+E eu não falei muito disso aqui, né, e aqui eu tava pensando no exercício, meio
+
+325
+00:25:07,800 --> 00:25:11,340
+que tem óbrico demais mesmo, que a onde eu vou colocar, eu tenho um real marginal, onde
+
+326
+00:25:11,340 --> 00:25:13,840
+eu vou colocar ele, só escolta a responder.
+
+327
+00:25:13,840 --> 00:25:19,380
+Na verdade, não, não, não perpeta a gente tem a, a gente trabalhando agora, né, não
+
+328
+00:25:19,380 --> 00:25:22,800
+em review na revisão dele, a gente tenta responder exatamente por pergunta, a gente tem
+
+329
+00:25:22,800 --> 00:25:25,600
+a gente entre ver, qual, o que a gente tivesse estimado nos dados?
+
+330
+00:25:25,600 --> 00:25:31,940
+Quando a gente quer levar em consideração um fato de que o investimento em uma política vai ter
+
+331
+00:25:31,940 --> 00:25:33,920
+impact em outra política.
+
+332
+00:25:33,920 --> 00:25:41,320
+E é o que você precisa, você totalmente precisa, mas mais ou menos precisa, é basicamente
+
+333
+00:25:41,320 --> 00:25:47,000
+as mesmas coisas que eu falei aqui, mas agora vamos, não é isso por, eu acho que a grande
+
+334
+00:25:47,000 --> 00:25:50,440
+verdade é que se a gente gastar mais o que a gente tem a minha impressão se pode
+
+335
+00:25:50,440 --> 00:25:54,200
+me corgerir, o que vai acontecer no falar das contas é que a dívida pública vai aumentar.
+
+336
+00:25:54,200 --> 00:25:57,200
+É isso que vai acontecer no final do ano, não é o Brasil, não é?
+
+337
+00:25:57,200 --> 00:26:02,400
+E só que a dívida pública pode ser pensada como política, para o governo é muito
+
+338
+00:26:02,400 --> 00:26:06,360
+imaginado, ele vai ter que aumentar atastos de juros e isso tem um efeito de bem-estar,
+
+339
+00:26:06,360 --> 00:26:10,880
+porque no geral quem se beneficia dessa política são os ricos e quem se produz de cada
+
+340
+00:26:10,880 --> 00:26:11,880
+dos sons pobres.
+
+341
+00:26:11,880 --> 00:26:18,560
+Então, a gente, na verdade, isso é um outro peito que eu sou doito pra escrever, é que qual é o MVPF
+
+342
+00:26:18,560 --> 00:26:19,560
+da dívida pública?
+
+343
+00:26:19,560 --> 00:26:23,760
+Porque esse, para mim, é o MVPF mais importante a gente que ela é a consideração
+
+344
+00:26:23,760 --> 00:26:29,920
+essa pergunta, ela vai acer o, essa pergunta de qual o impacto de aumentar o gasto
+
+345
+00:26:29,920 --> 00:26:37,640
+do governo e como se interagem, na verdade, com as restreções que o que pode
+
+346
+00:26:37,640 --> 00:26:38,640
+se me equirter em.
+
+347
+00:26:38,640 --> 00:26:42,280
+Eu não tenho muito o que dizer as outras perguntas, eu acho que tem muita coisa que você
+
+348
+00:26:42,280 --> 00:26:46,760
+falou que é a verdade e que tem a vir com restreções meio que técnicas, assim,
+
+349
+00:26:46,760 --> 00:26:52,600
+não quero gastar o tempo, a coisa que eu não tenho nada a dizer sobre isso, mas eu queria
+
+350
+00:26:52,600 --> 00:26:56,120
+agradecer, mas, uma vez, eu fiquei muito feliz com os perguntas de que bom que
+
+351
+00:26:56,120 --> 00:27:01,960
+eu vou te falar um pouco disso também.
+
+352
+00:27:01,960 --> 00:27:06,680
+Acho que a gente pode abrir uma realidade de perguntas, é, é, vamos começar
+
+353
+00:27:06,680 --> 00:27:12,240
+do Rio Pedro, João e Miguel, um a pergunta pra aí?
+
+354
+00:27:12,240 --> 00:27:25,840
+Eu não sei se ele pode falar um pouco mais, ele foi muito rápido sobre essa questão que eu acho
+
+355
+00:27:25,840 --> 00:27:37,440
+que é pelo cupante, que é como você de ganos atualiza os valores calculados para o momento
+
+356
+00:27:37,440 --> 00:27:43,640
+mais atual, você falou de alguma coisa sobre Machine Learning, que está trabalhando sobre isso,
+
+357
+00:27:43,640 --> 00:27:49,080
+é porque de fato os ares valores de três, você estimo para uma coisa super local, 70,
+
+358
+00:27:49,080 --> 00:27:56,720
+70, 7, 2,000 e 14, se eu estou falando realmente, talvez seja melhor estimativa que a gente
+
+359
+00:27:56,720 --> 00:28:06,360
+tem, já que a gente não tem nenhuma, mas, é, de fato, é difícil você calcular o exame e ver
+
+360
+00:28:06,360 --> 00:28:15,360
+para várias políticas em momentos diferentes, com contextos bastante estudos, então, se você
+
+361
+00:28:15,360 --> 00:28:22,320
+consegue rapidamente, da alguma ideia, e a segunda coisa que eu estava perguntando,
+
+362
+00:28:22,320 --> 00:28:31,960
+se a gente nessas duas medidas, você, na linha que ela vinha falando agora, já está incorporado
+
+363
+00:28:31,960 --> 00:28:42,200
+por sivas internalidades, fiscais neste escalcos que você está fazendo, no bem que você
+
+364
+00:28:42,200 --> 00:28:47,040
+está pensando em coisas muito marginais, que eu que está para você fazer, eu vou mexer,
+
+365
+00:28:47,040 --> 00:28:53,800
+sei lá, sem milhões no assamento, eu aloco mais para o bolsa família, do que para o problema
+
+366
+00:28:53,800 --> 00:29:03,440
+para o programa de x ou y, mas, todos eles vão ter externidade fiscais, e não está claro
+
+367
+00:29:03,440 --> 00:29:14,800
+se na tua medida de custo, essas externidade fiscais, elas aparecem, se você pensar em mudanças
+
+368
+00:29:14,800 --> 00:29:22,160
+maiores, mesmo que você tem a sol gângu, em seriam rancos interessantes, não sei se faz
+
+369
+00:29:22,160 --> 00:29:28,920
+sentido a pergunta, de incorporar externalidades fiscais para o mudança de marginais que você
+
+370
+00:29:28,920 --> 00:29:36,280
+estão falando, nessa segunda técnica, deixa eu não dê de ideia que eu tenho uma pergunta
+
+371
+00:29:36,280 --> 00:29:43,400
+em passar agora, ou vou preferir expandendo o Miguel, pode fazer na época, tá, porque no
+
+372
+00:29:43,400 --> 00:29:47,480
+senão se ela faz eu não sentindo a não, mas eu estava pensando em estar falando sobre
+
+373
+00:29:47,720 --> 00:29:51,440
+o que tem poucos programas no Brasil, mas vamos supor que a gente tivesse, se ela amistado
+
+374
+00:29:51,440 --> 00:29:56,840
+do dia, eu não vou guarda que tem vpf calculados para muitos programas, não é pouco, não
+
+375
+00:29:56,840 --> 00:30:02,280
+parte minhas são desprogramas, não é uma parte do orçamento, é a resto do problema dos
+
+376
+00:30:02,280 --> 00:30:09,360
+pesos, né, dos pesos de messedad, como é o test da população, tudo bem isso é algo que se
+
+377
+00:30:09,360 --> 00:30:14,680
+você faz o serve, consegue este alguma maneira você poderia calibrar e chegar nessões ótimas
+
+378
+00:30:14,680 --> 00:30:18,840
+para o futuro, mas a minha pergunta é ser literatura, é também espora bem que a gente
+
+379
+00:30:18,840 --> 00:30:24,040
+é a minha redessa da coisa, né, porque assim se você tem o Vpf de vários programas, que
+
+380
+00:30:24,040 --> 00:30:27,960
+ganha assim valores recentes, né, para um cair nesse problema que o Miguel falou, e eles
+
+381
+00:30:27,960 --> 00:30:33,640
+não mudaram muito, e você só disserba como gasto desse programa, eu esvario, um governo
+
+382
+00:30:33,640 --> 00:30:38,960
+de um ano pro outro, você poderia fazer a conta Rp, você fala assim, olha, é os pezos
+
+383
+00:30:38,960 --> 00:30:42,960
+implicitos que o governo está usando para o vídeo, o resto, supongo que o governo de fato
+
+384
+00:30:42,960 --> 00:30:46,960
+decidiu maximizar, né, tá tudo isso, mas assim, você a gente acha que o governo está
+
+385
+00:30:46,960 --> 00:30:51,960
+maximizando o pessoal das pessoas, o peso é implícia de mens lá, que ele está distribuindo
+
+386
+00:30:51,960 --> 00:30:57,480
+a boa população, não são esses, não é sei lá, e eu acho que isso também seja algo
+
+387
+00:30:57,480 --> 00:31:03,080
+muito mais, muito mais, não, não é assim mais, é mais passa, pois tem um consenso de que
+
+388
+00:31:03,080 --> 00:31:07,520
+pouca ele é esses, peso é implícia, então, muito longe do que seria preferir a razoada
+
+389
+00:31:07,520 --> 00:31:11,960
+na população do que fazer o contrário, não de agregar de preferência, não que seria
+
+390
+00:31:11,960 --> 00:31:16,520
+o ideal, não sei se focado que eu falei, mas seria interessante, não é o quanto,
+
+391
+00:31:16,520 --> 00:31:21,360
+se eu observar de mudar a zona prática, o que que você ainda desvistam surir, e ainda que
+
+392
+00:31:21,360 --> 00:31:24,960
+o vetor, e o resultado de ventores polísticas, que estão dando de peso prática,
+
+393
+00:31:24,960 --> 00:31:29,560
+é a gente que vive na população, né, hoje, acho que seria algo bastante interessante,
+
+394
+00:31:29,880 --> 00:31:33,560
+neste março, isso é feito, não, fazer isso.
+
+395
+00:31:34,560 --> 00:31:37,560
+Mas é mais uma boa vez, aqui, não, certo.
+
+396
+00:31:37,560 --> 00:31:45,560
+A minha bem relacionada com o que o Pedro está falando, eu acho que, enfim, a relação
+
+397
+00:31:45,560 --> 00:31:49,560
+é um pouco que a Deborah está falando sobre midim facto marginórios, sobre desigualdade,
+
+398
+00:31:49,560 --> 00:31:54,560
+e no sentido de que você pode estar mostrando, tal qual que é o, a consequência por meio
+
+399
+00:31:54,560 --> 00:31:59,520
+dos pessoas sociais da a locação existente do orçamento, que queria estar revelando
+
+400
+00:31:59,520 --> 00:32:03,520
+sobre quem está ganhando mais, mas a minha pergunta também sobre os pesos, e era um pouco
+
+401
+00:32:03,520 --> 00:32:10,520
+do que eu estava pensando durante a apresentação, é que a própria existência da política
+
+402
+00:32:10,520 --> 00:32:14,520
+muda a forma como a sociedade percebe aqueles pesos.
+
+403
+00:32:14,520 --> 00:32:18,520
+Então, se você fosse fazer a preferência das pessoas sobre redistribuição antes do bolso
+
+404
+00:32:18,520 --> 00:32:23,520
+da família, talvez você não tivesse pesquisificado sem a política, mas a existência da política
+
+405
+00:32:23,520 --> 00:32:29,520
+sucesso dela faz um com que expostas pessoas achem que redistribui faz sentido.
+
+406
+00:32:29,520 --> 00:32:34,520
+Então, tem uma parte do negócio que é, às vezes, a política precisa existir para a gente
+
+407
+00:32:34,520 --> 00:32:37,520
+descobrir que, de fato, aquela redistribuição daquela forma faz sentido.
+
+408
+00:32:37,520 --> 00:32:43,520
+Então, é menos uma questão de, mas, enfim, comparatilhar essa reflexão, assim, às vezes,
+
+409
+00:32:43,520 --> 00:32:47,520
+a evidencia que a gente tem até hoje não da conta daquilo que a gente espera da política,
+
+410
+00:32:47,520 --> 00:32:50,520
+mas não, nem por isso a gente quer deixar de fazer a política, então, como,
+
+411
+00:32:50,520 --> 00:32:53,520
+eventualmente incorporar isso, eventualmente com o experimento, então,
+
+412
+00:32:53,520 --> 00:32:56,520
+mas era um pouco nesse sentido dos pesos também.
+
+413
+00:32:56,520 --> 00:32:58,520
+Quase pedir para isso?
+
+414
+00:32:58,520 --> 00:33:04,520
+Porque se não, eu vou esquecer, o, então, se a primeira pergunta sobre a questão do,
+
+415
+00:33:04,520 --> 00:33:05,520
+da previsão, né?
+
+416
+00:33:05,520 --> 00:33:09,520
+Eu só quero dar a intuição de como é se meto do funciona.
+
+417
+00:33:09,520 --> 00:33:11,520
+Seria algo do tipo.
+
+418
+00:33:11,520 --> 00:33:16,520
+Eu concordo com, como foi de outro assim, pro caso, você família seria muito ruim
+
+419
+00:33:16,520 --> 00:33:19,520
+de gente usar esse MVPF de setenta andenta e setenta e setenta e setenta e setenta e sete
+
+420
+00:33:19,520 --> 00:33:22,520
+por um Bolsa-famerica ta em 600 razes hoje em dia.
+
+421
+00:33:22,520 --> 00:33:26,520
+Então, o que seria, qual seria ideia? Seria assim, a gente vai pensar no Real Machine Al,
+
+422
+00:33:26,520 --> 00:33:31,520
+de uma expansão de Bolsa-famerica ano que vem de 600, para 650,
+
+423
+00:33:31,520 --> 00:33:35,520
+e vamos supor que o critério de legibilidade tem de 300, 350.
+
+424
+00:33:35,520 --> 00:33:38,520
+O que, o, o, o, o, o, o, a ideia do método,
+
+425
+00:33:38,520 --> 00:33:43,520
+é, você vê mais ou menos onde estão as pessoas que vão entrar mecânicamente no programa de
+
+426
+00:33:43,520 --> 00:33:48,520
+as pessoas estão entre 335 e até na divisão de redor importado do cadastrônico.
+
+427
+00:33:48,520 --> 00:33:51,880
+Elas estão mais no nordeste, elas estão de proporcionar uma mente no sudeste, onde
+
+428
+00:33:51,880 --> 00:33:52,880
+elas estão?
+
+429
+00:33:52,880 --> 00:33:57,400
+E aí, se vai olhar para os efeitos causais, e também se vai ver se elas são homens e mulheres,
+
+430
+00:33:57,400 --> 00:34:03,280
+famílias e tais, tais, características de amográficas, e se vai olhar para o MPF, histórico e tentar
+
+431
+00:34:03,280 --> 00:34:09,720
+ver qual é o efeito causar nas famílias mais parecidos com essas que seriam afetadas
+
+432
+00:34:09,720 --> 00:34:10,720
+pela expansão futura.
+
+433
+00:34:10,720 --> 00:34:15,820
+A ideia é basicamente isso, é quase como manalhos de heterogeneidade para você tentar
+
+434
+00:34:15,820 --> 00:34:23,200
+prever qual é esse MPF futuro, essa é a intuição básica desse método, tinha, eu se que
+
+435
+00:34:23,200 --> 00:34:29,800
+se agora já, de segunda pergunta, a escena de dados fiscais, escena de dados fiscais,
+
+436
+00:34:29,800 --> 00:34:37,840
+elas já estão no denominador, eu não sei essa palavra, mas quando eu falo custo líquido,
+
+437
+00:34:37,840 --> 00:34:41,240
+exatamente o que ele é consideração a escena de dados fiscais, o fato de que quando
+
+438
+00:34:41,240 --> 00:34:45,360
+se coloque o dinheiro no bosso família, você vai mudar, por exemplo, o padrão de consumo
+
+439
+00:34:45,360 --> 00:34:50,520
+dessas pessoas e é recadar mais e sem mais, então a escena de dados fiscais, no mundo
+
+440
+00:34:50,520 --> 00:34:57,880
+ideal, elas estariam no cálculo MPF, sobre a questão do Pedro, isso já foi feito,
+
+441
+00:34:57,880 --> 00:35:04,320
+na verdade, tem uma literatura sobre isso, a grande crítica, a essa literatura que
+
+442
+00:35:04,320 --> 00:35:09,920
+está na sua pergunta, o que você está listando ali, não é algo que é importante do ponto
+
+443
+00:35:09,920 --> 00:35:13,920
+de vista normativo, porque o que importa não é o opinião do governo, o que importa é
+
+444
+00:35:13,920 --> 00:35:18,160
+o opinião do sociedade, mas é de fato você pode fazer esse exercício e ele setar isso
+
+445
+00:35:18,160 --> 00:35:23,300
+e de fato esse paper que eu falei hoje, que ele cita esses pesos de bem-estar nos
+
+446
+00:35:23,300 --> 00:35:28,000
+Estados Unidos, o gráfico final que eles mostram esse paper assim, esse aqui são os
+
+447
+00:35:28,000 --> 00:35:35,840
+pesos das escolhidas pela sociedade estadounidense, se que são os pesos escolhidas pelo
+
+448
+00:35:35,840 --> 00:35:39,880
+governo, os Estados Unidos, e como vocês devem, bom, pelo menos não vou falar que
+
+449
+00:35:39,880 --> 00:35:43,120
+vocês devem esperar, mas assim, o que eles encontram é que a sociedade americana, que
+
+450
+00:35:43,120 --> 00:35:50,480
+é muito mais distribuição do que o governo americano faz, sobre a sua pergunta de
+
+451
+00:35:50,480 --> 00:35:56,680
+peso de bem-estar também, qual que era lembra, a indigenda de processo, certo, então a
+
+452
+00:35:56,680 --> 00:36:01,920
+minha visão sobre isso é seguinte, eu concordo com que você dizendo, porque a gente pode
+
+453
+00:36:01,920 --> 00:36:06,080
+aprender como sociedade, e eu, acertamente, aprendo um pouco, o confeto do pé de meio,
+
+454
+00:36:06,080 --> 00:36:11,080
+coisa desse tipo, né, e eu acho que se pode ter feito nos pesos de bem-estar, eu ainda acho
+
+455
+00:36:11,080 --> 00:36:14,840
+que o melhor que a gente pode fazer, como sociedade, é pensar nos pesos de bem-estar
+
+456
+00:36:14,840 --> 00:36:19,440
+ritual, é, para algumas razões assim, para começar a pensar no caso do Boce Família,
+
+457
+00:36:19,440 --> 00:36:22,720
+é verdade que eu acho que o Boce Família foi tão bem decidido que o cidade brasileiro
+
+458
+00:36:22,720 --> 00:36:26,520
+agora é mais próide, se você não quer antes, eu concordo com esse statement, se fosse
+
+459
+00:36:26,520 --> 00:36:32,720
+postar alguma coisa, né, mas a questão é que mesmo em um mundo que será de brasileira,
+
+460
+00:36:32,720 --> 00:36:36,260
+ninguém quer de se pressão, a gente ainda quer o Boce Família, porque alguma
+
+461
+00:36:36,260 --> 00:36:39,880
+de se pressão vai ter que ir esse efeito, conta da utilidade mais de novo do acrescento.
+
+462
+00:36:39,880 --> 00:36:45,040
+Então, eu acho que o Boce Família existiria, se a gente vai se caminhando na direção
+
+463
+00:36:45,040 --> 00:36:50,240
+do political, a gente qualquer forma, e aí a sociedade aprenderia, e a gente adaptaria
+
+464
+00:36:50,240 --> 00:36:51,240
+isso.
+
+465
+00:36:51,240 --> 00:36:55,120
+Então, e a outra coisa é que é importante de te levar em consideração que, na hora de
+
+466
+00:36:55,320 --> 00:36:59,880
+tomar esses pies, os acestores terem que as minhas vezes no mundo atual, porque é do
+
+467
+00:36:59,880 --> 00:37:05,100
+mundo atual que vai partir essa reforma. Então a gente quer pensar nos este tipo
+
+468
+00:37:05,100 --> 00:37:09,460
+deullos da grossação que o mundo tem esses políticas atuales.
+
+469
+00:37:13,400 --> 00:37:16,520
+Herronga, é, éfeito.
+
+470
+00:37:16,720 --> 00:37:21,800
+Vou meixe-me fazer um pergunta, pesada.
+
+471
+00:37:21,800 --> 00:37:23,680
+Deftough songs de final.
+
+472
+00:37:23,680 --> 00:37:25,680
+a pessoa era então.
+
+473
+00:37:25,680 --> 00:37:28,680
+Então, eu tinha uma base que tem a hora que eu venho um índice de opúbito,
+
+474
+00:37:28,680 --> 00:37:31,680
+tem dez anos que eu não faço uma aula de micro economia.
+
+475
+00:37:31,680 --> 00:37:33,680
+Também perguntam que seu ouviria se você fosse na fafiz,
+
+476
+00:37:33,680 --> 00:37:37,680
+por exemplo, que é qual o limite de usar esse método?
+
+477
+00:37:37,680 --> 00:37:41,680
+Assim, não o limite metodológico, mas o limite de justi social,
+
+478
+00:37:41,680 --> 00:37:45,680
+de questões humanas mesmo, porque eu entendo,
+
+479
+00:37:45,680 --> 00:37:48,680
+é que se a gente aplica se isso para decidir o orçamento,
+
+480
+00:37:48,680 --> 00:37:51,680
+virar uma tecnologia do bem-estar social.
+
+481
+00:37:51,680 --> 00:37:54,680
+E isso é perigoso também, então,
+
+482
+00:37:54,680 --> 00:37:59,680
+eu entendo a defesa do método para que são as locais e pressanais imaginal,
+
+483
+00:37:59,680 --> 00:38:02,680
+mas eu queria entender como você vê essas questões mais humanas,
+
+484
+00:38:02,680 --> 00:38:06,680
+que poderiam sair de uma análise incriminada
+
+485
+00:38:06,680 --> 00:38:08,680
+usando a metodológica.
+
+486
+00:38:08,680 --> 00:38:11,680
+Você pode só me dar um exemplo do que qual o do pedigo,
+
+487
+00:38:11,680 --> 00:38:13,680
+sim, que você vê com...
+
+488
+00:38:15,680 --> 00:38:19,680
+Por exemplo, quando você fala da questão de que os gas com crianças
+
+489
+00:38:19,680 --> 00:38:22,680
+são, tem uma proteína de maior um,
+
+490
+00:38:22,680 --> 00:38:25,680
+um bem-estar maior que o gas com em dose.
+
+491
+00:38:25,680 --> 00:38:28,680
+Isso é uma coisa que pode ser perigosa se você leva ao limite,
+
+492
+00:38:28,680 --> 00:38:29,680
+ao matemar.
+
+493
+00:38:29,680 --> 00:38:32,680
+Tem um outro exemplo, que sempre me pega também,
+
+494
+00:38:32,680 --> 00:38:34,680
+o pessoal aqui trabalhou no método logia na mapa,
+
+495
+00:38:34,680 --> 00:38:37,680
+que é um dos critérios que se usava para...
+
+496
+00:38:37,680 --> 00:38:40,680
+E aí depois eu tenho que ver como é que ficou isso.
+
+497
+00:38:40,680 --> 00:38:43,680
+Quando as critérias que eram usados para...
+
+498
+00:38:43,680 --> 00:38:47,680
+E é um firmamento muito interessante de avaliação aquisência,
+
+499
+00:38:47,680 --> 00:38:49,680
+e até conversa bem com isso daqui que isso daqui poderia,
+
+500
+00:38:49,680 --> 00:38:51,680
+também enfim, alimentar, etc.,
+
+501
+00:38:51,680 --> 00:38:54,680
+de certa forma, instrumento como é isso.
+
+502
+00:38:54,680 --> 00:38:58,680
+Mas a política ponto ava de acordo com...
+
+503
+00:38:58,680 --> 00:39:00,680
+tinha um critério que era focalização.
+
+504
+00:39:00,680 --> 00:39:02,680
+E aí, quando eu ia olhar,
+
+505
+00:39:02,680 --> 00:39:05,680
+essa audia do cação, e eu sempre mal.
+
+506
+00:39:05,680 --> 00:39:08,680
+E aí, então, de fato,
+
+507
+00:39:08,680 --> 00:39:10,680
+como é que eu vou lidar com isso,
+
+508
+00:39:10,680 --> 00:39:13,680
+sendo que essa audia do cação na verdade são políticas universais.
+
+509
+00:39:13,680 --> 00:39:14,680
+E são direitos.
+
+510
+00:39:14,680 --> 00:39:17,680
+Então, acho que é um som, também, de exemplo, seguindo.
+
+511
+00:39:19,680 --> 00:39:21,680
+Pega a pergunta bem técnica.
+
+512
+00:39:21,680 --> 00:39:23,680
+Eu só fiquei com a dúvida assim.
+
+513
+00:39:23,680 --> 00:39:27,680
+Quando você tem benefícios inteira temporais,
+
+514
+00:39:27,680 --> 00:39:28,680
+como é que você faz?
+
+515
+00:39:28,680 --> 00:39:30,680
+Qual é o valor presente líquido?
+
+516
+00:39:30,680 --> 00:39:33,680
+E aí, depois eu não vou dar explicação.
+
+517
+00:39:33,680 --> 00:39:36,680
+Eu comecei a pensar se o MFV...
+
+518
+00:39:36,680 --> 00:39:38,680
+Quer dizer, MVPF...
+
+519
+00:39:38,680 --> 00:39:40,680
+Ele é...
+
+520
+00:39:40,680 --> 00:39:43,680
+Ele é o custo-benefício quando é uma razão.
+
+521
+00:39:43,680 --> 00:39:44,680
+É a mesma coisa.
+
+522
+00:39:44,680 --> 00:39:46,680
+Não consegui entender qual é a diferença.
+
+523
+00:39:46,680 --> 00:39:47,680
+O custo-benefício?
+
+524
+00:39:47,680 --> 00:39:48,680
+É.
+
+525
+00:39:48,680 --> 00:39:50,680
+O custo-benefício quando é custo-benefício,
+
+526
+00:39:50,680 --> 00:39:51,680
+quando é definido essa forma,
+
+527
+00:39:51,680 --> 00:39:53,680
+ele é exatamente a mesma coisa.
+
+528
+00:39:53,680 --> 00:39:55,680
+E essa coisa tem temporal,
+
+529
+00:39:55,680 --> 00:39:56,680
+com conta-fe de juros,
+
+530
+00:39:56,680 --> 00:39:58,680
+como é que eu operacionalizo essa...
+
+531
+00:39:58,680 --> 00:40:00,680
+Se nem exemplas crianças aí,
+
+532
+00:40:00,680 --> 00:40:02,680
+eu não ia ter um fluxo de benefício no futuro.
+
+533
+00:40:06,680 --> 00:40:08,680
+Pode fazer agora que eu amocando.
+
+534
+00:40:10,680 --> 00:40:12,680
+Então, acho que meu pastas minhas dúvidas
+
+535
+00:40:12,680 --> 00:40:15,680
+já está sentrada na questão da disposição apagar,
+
+536
+00:40:15,680 --> 00:40:16,680
+acho que do ponto de vista empírio,
+
+537
+00:40:16,680 --> 00:40:18,680
+que é um de surge mais dúvida sobre o que de patro,
+
+538
+00:40:18,680 --> 00:40:20,680
+esse avariável da diz.
+
+539
+00:40:20,680 --> 00:40:22,680
+E aí, eu fiquei pensando algumas toções
+
+540
+00:40:22,680 --> 00:40:24,680
+em que, na verdade,
+
+541
+00:40:24,680 --> 00:40:27,680
+pequenas mudanças institucionais e uma política,
+
+542
+00:40:27,680 --> 00:40:29,680
+que até mudanças mais robustas,
+
+543
+00:40:29,680 --> 00:40:31,680
+elas não alteram apenas nos parâmetros dessa política,
+
+544
+00:40:31,680 --> 00:40:33,680
+mas elas alteram parâmetros de outras,
+
+545
+00:40:33,680 --> 00:40:34,680
+no caso, por exemplo,
+
+546
+00:40:34,680 --> 00:40:36,680
+desse período do Bolsa Família,
+
+547
+00:40:36,680 --> 00:40:38,680
+se alguma política não contributiva,
+
+548
+00:40:38,680 --> 00:40:41,680
+ela amplia a se o valor do benefício
+
+549
+00:40:41,680 --> 00:40:44,680
+da renda percapta mínima para aquele limite,
+
+550
+00:40:44,680 --> 00:40:47,680
+que foi pressalizado na cima de setenta e sete reais.
+
+551
+00:40:47,680 --> 00:40:49,680
+Em última instância, você teria uma queda,
+
+552
+00:40:49,680 --> 00:40:51,680
+como foi pressalizado na pesquisa,
+
+553
+00:40:51,680 --> 00:40:53,680
+da disposição apagar pelo Bolsa Família.
+
+554
+00:40:53,680 --> 00:40:55,680
+Então, uma reforma em uma outra política,
+
+555
+00:40:55,680 --> 00:40:58,680
+mudaria a disposição apagar no Bolsa Família,
+
+556
+00:40:58,680 --> 00:40:59,680
+então, na verdade,
+
+557
+00:40:59,680 --> 00:41:01,680
+uma política poderia passar na frente no ranking,
+
+558
+00:41:01,680 --> 00:41:02,680
+não porque,
+
+559
+00:41:02,680 --> 00:41:05,680
+ela foi pressalizado a disposição apagar prévia,
+
+560
+00:41:05,680 --> 00:41:06,680
+mas porque ela foi capaz de derrobar
+
+561
+00:41:06,680 --> 00:41:08,680
+a disposição apagar de outra política.
+
+562
+00:41:08,680 --> 00:41:09,680
+Então, o que?
+
+563
+00:41:10,680 --> 00:41:13,680
+Por exemplo, alguma outra política não contributiva,
+
+564
+00:41:13,680 --> 00:41:16,680
+ela mudou a renda percapta mínima para essas beneficiários,
+
+565
+00:41:16,680 --> 00:41:18,680
+e aí, você incluiu beneficiórios quando a percapta,
+
+566
+00:41:18,680 --> 00:41:19,680
+então, que se atentem o resto,
+
+567
+00:41:19,680 --> 00:41:20,680
+se atentem o resto para cima,
+
+568
+00:41:20,680 --> 00:41:23,680
+então, aquele grupo que pulou para a Bolsa Família,
+
+569
+00:41:23,680 --> 00:41:25,680
+ele, a gente pode fazer potas,
+
+570
+00:41:25,680 --> 00:41:26,680
+e que ele não pularia,
+
+571
+00:41:26,680 --> 00:41:28,680
+não teria incentivos para apular para o Bolsa Família.
+
+572
+00:41:28,680 --> 00:41:30,680
+Doos políticos mudaram mesmo,
+
+573
+00:41:30,680 --> 00:41:31,680
+nesse exemplo,
+
+574
+00:41:31,680 --> 00:41:34,680
+então, se a gente fizer um ranking de política,
+
+575
+00:41:34,680 --> 00:41:36,680
+na verdade, o que a gente vai ter é que uma política,
+
+576
+00:41:36,680 --> 00:41:38,680
+pode ser visto como,
+
+577
+00:41:38,680 --> 00:41:41,680
+seria a política primeiro lugar do ranking,
+
+578
+00:41:41,680 --> 00:41:42,680
+se a gente vai falar dessa forma,
+
+579
+00:41:42,680 --> 00:41:44,680
+na verdade, porque ela foi capaz de derrobar
+
+580
+00:41:44,680 --> 00:41:46,680
+a disposição apagar de uma outra política.
+
+581
+00:41:46,680 --> 00:41:48,680
+Então, eu queria saber quais são desafios disso
+
+582
+00:41:48,680 --> 00:41:50,680
+para que na verdade, você não tem uma competição entre política,
+
+583
+00:41:50,680 --> 00:41:52,680
+mas complementar a idade entre programas, né?
+
+584
+00:42:06,680 --> 00:42:09,680
+Então,
+
+585
+00:42:13,680 --> 00:42:14,680
+e vai falar do logicamente,
+
+586
+00:42:14,680 --> 00:42:16,680
+isso traz um desafio que, na verdade,
+
+587
+00:42:16,680 --> 00:42:18,680
+chegando naquele gráfico de dispersão,
+
+588
+00:42:18,680 --> 00:42:20,680
+por exemplo, dos EMVPFs,
+
+589
+00:42:20,680 --> 00:42:21,680
+diferentes políticas, Estados Unidos,
+
+590
+00:42:21,680 --> 00:42:22,680
+então,
+
+591
+00:42:22,680 --> 00:42:24,680
+uma mudança em uma política,
+
+592
+00:42:24,680 --> 00:42:27,680
+você precisaria recalcular todo o gráfico,
+
+593
+00:42:27,680 --> 00:42:29,680
+porque é a disposição apagar das outras políticas,
+
+594
+00:42:29,680 --> 00:42:30,680
+serão fetadas,
+
+595
+00:42:30,680 --> 00:42:31,680
+por mudanças,
+
+596
+00:42:31,680 --> 00:42:32,680
+uma política específica.
+
+597
+00:42:32,680 --> 00:42:33,680
+Então, é tolégicamente,
+
+598
+00:42:33,680 --> 00:42:35,680
+isso traz algumas complexidades,
+
+599
+00:42:35,680 --> 00:42:37,680
+como você é para essa lista, né, quem?
+
+600
+00:42:37,680 --> 00:42:39,680
+O outro caso é que eu fiquei pensando
+
+601
+00:42:39,680 --> 00:42:40,680
+como é para essa lista,
+
+602
+00:42:40,680 --> 00:42:41,680
+também, o variável,
+
+603
+00:42:41,680 --> 00:42:43,680
+da disposição apagar,
+
+604
+00:42:43,680 --> 00:42:44,680
+desespera que é essa,
+
+605
+00:42:44,680 --> 00:42:47,680
+da infância da primeira infância, né?
+
+606
+00:42:47,680 --> 00:42:49,680
+Algumas, talvez, alguns ganhos,
+
+607
+00:42:49,680 --> 00:42:50,680
+para a família,
+
+608
+00:42:50,680 --> 00:42:51,680
+quando é tipo em simpulíticas,
+
+609
+00:42:51,680 --> 00:42:52,680
+voltas,
+
+610
+00:42:52,680 --> 00:42:53,680
+perifâncias,
+
+611
+00:42:53,680 --> 00:42:55,680
+ou porque existe um ganho monetário,
+
+612
+00:42:55,680 --> 00:42:56,680
+para a família,
+
+613
+00:42:56,680 --> 00:42:57,680
+ou porque existe um gango mudança
+
+614
+00:42:57,680 --> 00:42:58,680
+na rotina,
+
+615
+00:42:58,680 --> 00:42:59,680
+isso traz mais tempo,
+
+616
+00:42:59,680 --> 00:43:00,680
+suporte,
+
+617
+00:43:00,680 --> 00:43:01,680
+aos centímetros adultos,
+
+618
+00:43:01,680 --> 00:43:02,680
+mas quando,
+
+619
+00:43:02,680 --> 00:43:03,680
+a política sentida,
+
+620
+00:43:03,680 --> 00:43:04,680
+especificamente,
+
+621
+00:43:04,680 --> 00:43:05,680
+pela criança,
+
+622
+00:43:05,680 --> 00:43:06,680
+as suas condições,
+
+623
+00:43:06,680 --> 00:43:07,680
+muito mudam mais adultos,
+
+624
+00:43:07,680 --> 00:43:08,680
+não percebeam isso,
+
+625
+00:43:08,680 --> 00:43:10,680
+a gente calcula disposição apagar,
+
+626
+00:43:10,680 --> 00:43:11,680
+dessa política,
+
+627
+00:43:11,680 --> 00:43:12,680
+combate,
+
+628
+00:43:12,680 --> 00:43:13,680
+preferência,
+
+629
+00:43:13,680 --> 00:43:14,680
+dos adultos,
+
+630
+00:43:14,680 --> 00:43:15,680
+a gente,
+
+631
+00:43:15,680 --> 00:43:16,680
+na verdade,
+
+632
+00:43:16,680 --> 00:43:17,680
+tiraria,
+
+633
+00:43:17,680 --> 00:43:18,680
+sei se seria a palavra,
+
+634
+00:43:18,680 --> 00:43:19,680
+isso, mas tiraria o foco,
+
+635
+00:43:19,680 --> 00:43:20,680
+do beneficiário da política,
+
+636
+00:43:20,680 --> 00:43:21,680
+seriam as crianças.
+
+637
+00:43:21,680 --> 00:43:22,680
+Então, a gente julgaria
+
+638
+00:43:22,680 --> 00:43:24,680
+uma política com uma política,
+
+639
+00:43:24,680 --> 00:43:26,680
+que não valeria tanto investimento,
+
+640
+00:43:26,680 --> 00:43:27,680
+na verdade,
+
+641
+00:43:27,680 --> 00:43:28,680
+porque a gente,
+
+642
+00:43:28,680 --> 00:43:30,680
+está operacionalizando,
+
+643
+00:43:30,680 --> 00:43:31,680
+sponsored apagar,
+
+644
+00:43:31,680 --> 00:43:32,680
+porque a gente não deveria,
+
+645
+00:43:32,680 --> 00:43:33,680
+e,
+
+646
+00:43:33,680 --> 00:43:34,680
+eu acho que,
+
+647
+00:43:34,680 --> 00:43:35,680
+seria difícil,
+
+648
+00:43:35,680 --> 00:43:36,680
+para estar livre,
+
+649
+00:43:36,680 --> 00:43:38,680
+implicamentos,
+
+650
+00:43:38,680 --> 00:43:40,680
+a disposição apagar,
+
+651
+00:43:40,680 --> 00:43:41,680
+das crianças,
+
+652
+00:43:41,680 --> 00:43:42,680
+então,
+
+653
+00:43:42,680 --> 00:43:43,680
+essa outra questão,
+
+654
+00:43:43,680 --> 00:43:45,680
+acho que a gente pode ter bons exemplos,
+
+655
+00:43:45,680 --> 00:43:46,680
+de políticas,
+
+656
+00:43:46,680 --> 00:43:48,680
+com os dias de disposição apagar,
+
+657
+00:43:48,680 --> 00:43:49,680
+uma disposição baixa,
+
+658
+00:43:49,680 --> 00:43:51,680
+mas isso não deligitima,
+
+659
+00:43:51,680 --> 00:43:52,680
+o que seria o papel da
+
+660
+00:43:52,680 --> 00:43:53,680
+essa política,
+
+661
+00:43:53,680 --> 00:43:54,680
+não se estima mais,
+
+662
+00:43:54,680 --> 00:43:55,680
+antes de estar social,
+
+663
+00:43:55,680 --> 00:43:56,680
+não.
+
+664
+00:43:56,680 --> 00:43:57,680
+Então,
+
+665
+00:43:57,680 --> 00:43:58,680
+sobre essa sua pergunta,
+
+666
+00:43:58,680 --> 00:43:59,680
+sobre,
+
+667
+00:43:59,680 --> 00:44:00,680
+eu vou tentar responder,
+
+668
+00:44:00,680 --> 00:44:01,680
+usando o mesmo exemplo,
+
+669
+00:44:01,680 --> 00:44:02,680
+que foi dado,
+
+670
+00:44:02,680 --> 00:44:03,680
+que eu acho que a coisa da
+
+671
+00:44:03,680 --> 00:44:04,680
+focalização,
+
+672
+00:44:04,680 --> 00:44:05,680
+eu entendi o exemplo da focalização,
+
+673
+00:44:05,680 --> 00:44:06,680
+mas é um exemplo,
+
+674
+00:44:06,680 --> 00:44:07,680
+que eu acho que,
+
+675
+00:44:07,680 --> 00:44:08,680
+ele tem um pouco menos
+
+676
+00:44:08,680 --> 00:44:09,680
+a ver com a MPP,
+
+677
+00:44:09,680 --> 00:44:11,680
+o dia 2 concreença,
+
+678
+00:44:11,680 --> 00:44:13,680
+eu,
+
+679
+00:44:13,680 --> 00:44:16,680
+eu entendo demais isso,
+
+680
+00:44:16,680 --> 00:44:18,680
+e eu acho que são problemas da,
+
+681
+00:44:18,680 --> 00:44:19,680
+assim,
+
+682
+00:44:19,680 --> 00:44:20,680
+deixa eu falar,
+
+683
+00:44:20,680 --> 00:44:21,680
+primeiro,
+
+684
+00:44:21,680 --> 00:44:22,680
+como é que isso seria,
+
+685
+00:44:22,680 --> 00:44:23,680
+essa crítica,
+
+686
+00:44:23,680 --> 00:44:24,680
+a sua,
+
+687
+00:44:24,680 --> 00:44:25,680
+ela entraria no que está sendo
+
+688
+00:44:25,680 --> 00:44:26,680
+deito aqui,
+
+689
+00:44:26,680 --> 00:44:27,680
+pode ser que tem um grupo
+
+690
+00:44:27,680 --> 00:44:28,680
+na sociedade,
+
+691
+00:44:28,680 --> 00:44:29,680
+que,
+
+692
+00:44:29,680 --> 00:44:30,680
+assim,
+
+693
+00:44:30,680 --> 00:44:31,680
+a sociedade,
+
+694
+00:44:31,680 --> 00:44:32,680
+é,
+
+695
+00:44:32,680 --> 00:44:33,680
+a mais judadretariamente,
+
+696
+00:44:33,680 --> 00:44:34,680
+coloque um peso,
+
+697
+00:44:34,680 --> 00:44:35,680
+até negativo nesse grupo,
+
+698
+00:44:35,680 --> 00:44:36,680
+uma minoria aqui,
+
+699
+00:44:36,680 --> 00:44:37,680
+tipo,
+
+700
+00:44:37,680 --> 00:44:38,680
+imagina assim,
+
+701
+00:44:38,680 --> 00:44:39,680
+eu acho que,
+
+702
+00:44:39,680 --> 00:44:40,680
+isso é um problema da democracia,
+
+703
+00:44:40,680 --> 00:44:41,680
+né,
+
+704
+00:44:41,680 --> 00:44:42,680
+por isso que a gente tem os três
+
+705
+00:44:42,680 --> 00:44:43,680
+poderes,
+
+706
+00:44:43,680 --> 00:44:44,680
+ou o judiciário tem
+
+707
+00:44:44,680 --> 00:44:45,680
+esse dever de entender,
+
+708
+00:44:45,680 --> 00:44:46,680
+por conta disso,
+
+709
+00:44:46,680 --> 00:44:48,680
+e eu concordo que
+
+710
+00:44:48,680 --> 00:44:49,680
+essas mesmas críticas que são
+
+711
+00:44:49,680 --> 00:44:50,680
+colocadas,
+
+712
+00:44:50,680 --> 00:44:52,680
+é,
+
+713
+00:44:52,680 --> 00:44:54,680
+eu realmente acho que essa sua crítica,
+
+714
+00:44:54,680 --> 00:44:55,680
+ela é uma crítica,
+
+715
+00:44:55,680 --> 00:44:56,680
+também,
+
+716
+00:44:56,680 --> 00:44:57,680
+cabe democracia como todos,
+
+717
+00:44:57,680 --> 00:44:58,680
+assim,
+
+718
+00:44:58,680 --> 00:44:59,680
+quando a gente decide
+
+719
+00:44:59,680 --> 00:45:00,680
+que é uma sociedade
+
+720
+00:45:00,680 --> 00:45:01,680
+onde a maioria vai decidir
+
+721
+00:45:01,680 --> 00:45:03,680
+para quem vai se beneficiar, né,
+
+722
+00:45:03,680 --> 00:45:04,680
+a gente,
+
+723
+00:45:04,680 --> 00:45:06,680
+a minoria fica desprotegida,
+
+724
+00:45:06,680 --> 00:45:07,680
+e eu acho que são
+
+725
+00:45:07,680 --> 00:45:08,680
+problemas,
+
+726
+00:45:08,680 --> 00:45:10,680
+é, ao mesmo tempo,
+
+727
+00:45:10,680 --> 00:45:11,680
+o,
+
+728
+00:45:11,680 --> 00:45:12,680
+o,
+
+729
+00:45:12,680 --> 00:45:13,680
+a grande vantagem,
+
+730
+00:45:13,680 --> 00:45:14,680
+porque do que está sendo deito aqui,
+
+731
+00:45:14,680 --> 00:45:15,680
+é que as minorias
+
+732
+00:45:15,680 --> 00:45:16,680
+elas vão ter alguma voz,
+
+733
+00:45:16,680 --> 00:45:17,680
+porque elas também
+
+734
+00:45:17,680 --> 00:45:18,680
+vão determinar
+
+735
+00:45:18,680 --> 00:45:19,680
+esses pelos bem-estar,
+
+736
+00:45:19,680 --> 00:45:20,680
+então,
+
+737
+00:45:20,680 --> 00:45:21,680
+menos, né,
+
+738
+00:45:21,680 --> 00:45:22,680
+mas pode ser que,
+
+739
+00:45:22,680 --> 00:45:23,680
+se não seja suficiente,
+
+740
+00:45:23,680 --> 00:45:24,680
+e de fato,
+
+741
+00:45:24,680 --> 00:45:25,680
+eu acho que isso,
+
+742
+00:45:25,680 --> 00:45:26,680
+não é uma coisa que o método
+
+743
+00:45:26,680 --> 00:45:27,680
+por si só do jeito,
+
+744
+00:45:28,680 --> 00:45:29,680
+mas eu acho que,
+
+745
+00:45:29,680 --> 00:45:30,680
+assim,
+
+746
+00:45:30,680 --> 00:45:31,680
+a minha,
+
+747
+00:45:31,680 --> 00:45:32,680
+eu tenho que pensar mais sobre isso,
+
+748
+00:45:32,680 --> 00:45:33,680
+mas eu tenho esperança de que,
+
+749
+00:45:33,680 --> 00:45:34,680
+a gente consiga,
+
+750
+00:45:34,680 --> 00:45:35,680
+é,
+
+751
+00:45:35,680 --> 00:45:36,680
+corgiou o método
+
+752
+00:45:36,680 --> 00:45:38,680
+para proteger essas minorias,
+
+753
+00:45:38,680 --> 00:45:39,680
+é,
+
+754
+00:45:39,680 --> 00:45:40,680
+se tem falado,
+
+755
+00:45:40,680 --> 00:45:41,680
+é,
+
+756
+00:45:41,680 --> 00:45:43,680
+sobre a questão dos benefícios
+
+757
+00:45:43,680 --> 00:45:44,680
+de intertemporais,
+
+758
+00:45:44,680 --> 00:45:45,680
+como a gente pensa
+
+759
+00:45:45,680 --> 00:45:46,680
+nesse MPF,
+
+760
+00:45:46,680 --> 00:45:47,680
+num modelo de nome,
+
+761
+00:45:47,680 --> 00:45:48,680
+com, né,
+
+762
+00:45:48,680 --> 00:45:49,680
+é,
+
+763
+00:45:49,680 --> 00:45:50,680
+eu acho que tem duas dinâmicas que
+
+764
+00:45:50,680 --> 00:45:51,680
+importam aqui,
+
+765
+00:45:51,680 --> 00:45:52,680
+é,
+
+766
+00:45:52,680 --> 00:45:53,680
+uma, que é,
+
+767
+00:45:53,680 --> 00:45:54,680
+a do numerador,
+
+768
+00:45:54,680 --> 00:45:55,680
+da disposição a pagar,
+
+769
+00:45:55,680 --> 00:45:56,680
+e outra, que é,
+
+770
+00:45:56,680 --> 00:45:57,680
+que a gente quer trazer tantas
+
+771
+00:45:57,680 --> 00:45:58,680
+de disposição a pagar,
+
+772
+00:45:58,680 --> 00:45:59,680
+futura,
+
+773
+00:45:59,680 --> 00:46:00,680
+quanto se custa o futuro
+
+774
+00:46:00,680 --> 00:46:01,680
+a valor presente,
+
+775
+00:46:01,680 --> 00:46:02,680
+a,
+
+776
+00:46:02,680 --> 00:46:03,680
+a, a diferença,
+
+777
+00:46:03,680 --> 00:46:04,680
+tipo, o que,
+
+778
+00:46:04,680 --> 00:46:05,680
+quando a gente quer trazer
+
+779
+00:46:05,680 --> 00:46:06,680
+de disposição a pagar
+
+780
+00:46:06,680 --> 00:46:07,680
+valor presente,
+
+781
+00:46:07,680 --> 00:46:08,680
+a gente provavelmente,
+
+782
+00:46:08,680 --> 00:46:09,680
+apesar de algum factor
+
+783
+00:46:09,680 --> 00:46:10,680
+de desconto intertemporal,
+
+784
+00:46:10,680 --> 00:46:11,680
+né,
+
+785
+00:46:11,680 --> 00:46:12,680
+que tem a ver com as preferências,
+
+786
+00:46:12,680 --> 00:46:13,680
+intertemporais,
+
+787
+00:46:13,680 --> 00:46:14,680
+e existe a vida assim,
+
+788
+00:46:14,680 --> 00:46:15,680
+porque sobre isso,
+
+789
+00:46:15,680 --> 00:46:16,680
+gente, né,
+
+790
+00:46:16,680 --> 00:46:17,680
+general,
+
+791
+00:46:17,680 --> 00:46:18,680
+você pode,
+
+792
+00:46:18,680 --> 00:46:19,680
+sei lá,
+
+793
+00:46:19,680 --> 00:46:20,680
+ver quanto que as pessoas
+
+794
+00:46:20,680 --> 00:46:21,680
+estão dispossas a,
+
+795
+00:46:21,680 --> 00:46:22,680
+a pagar,
+
+796
+00:46:22,680 --> 00:46:23,680
+por um título que vai pagar
+
+797
+00:46:23,680 --> 00:46:24,680
+daqui a cinco anos,
+
+798
+00:46:24,680 --> 00:46:25,680
+versus dez anos,
+
+799
+00:46:25,680 --> 00:46:26,680
+né,
+
+800
+00:46:26,680 --> 00:46:27,680
+por exemplo,
+
+801
+00:46:27,680 --> 00:46:28,680
+então,
+
+802
+00:46:28,680 --> 00:46:29,680
+é,
+
+803
+00:46:29,680 --> 00:46:30,680
+isso pra gente ver
+
+804
+00:46:30,680 --> 00:46:31,680
+como que as pessoas estão
+
+805
+00:46:31,680 --> 00:46:33,680
+descontando o futuro,
+
+806
+00:46:33,680 --> 00:46:34,680
+de forma análoga,
+
+807
+00:46:34,680 --> 00:46:35,680
+para se pensar no custo,
+
+808
+00:46:35,680 --> 00:46:36,680
+você tem que fazer uma soma,
+
+809
+00:46:36,680 --> 00:46:37,680
+né,
+
+810
+00:46:37,680 --> 00:46:38,680
+do desses custos ao longo do tempo,
+
+811
+00:46:38,680 --> 00:46:39,680
+é descontado
+
+812
+00:46:39,680 --> 00:46:40,680
+para o taxo de duros,
+
+813
+00:46:40,680 --> 00:46:41,680
+é,
+
+814
+00:46:41,680 --> 00:46:42,680
+que o governo,
+
+815
+00:46:42,680 --> 00:46:43,680
+vai ter que pagar, né,
+
+816
+00:46:43,680 --> 00:46:44,680
+que,
+
+817
+00:46:44,680 --> 00:46:45,680
+então,
+
+818
+00:46:45,680 --> 00:46:46,680
+então,
+
+819
+00:46:46,680 --> 00:46:47,680
+eu acho que é das formas que a gente
+
+820
+00:46:47,680 --> 00:46:48,680
+vai fazer essas duas coisas,
+
+821
+00:46:48,680 --> 00:46:49,680
+tem outra coisa que eu nem falei aqui,
+
+822
+00:46:49,680 --> 00:46:50,680
+mas que,
+
+823
+00:46:50,680 --> 00:46:51,680
+acho que a gente começa a mais ser
+
+824
+00:46:51,680 --> 00:46:52,680
+sobre isso hoje, né,
+
+825
+00:46:52,680 --> 00:46:53,680
+que tipo,
+
+826
+00:46:53,680 --> 00:46:54,680
+que tem um problema aqui,
+
+827
+00:46:54,680 --> 00:46:56,680
+que acaba no máximo no presente, né,
+
+828
+00:46:56,680 --> 00:46:58,680
+e a gente quer ao efeito de longo prazo,
+
+829
+00:46:58,680 --> 00:46:59,680
+e aí,
+
+830
+00:46:59,680 --> 00:47:00,680
+pra isso,
+
+831
+00:47:00,680 --> 00:47:02,680
+acho que esses metos dos novos,
+
+832
+00:47:02,680 --> 00:47:03,680
+que estão sendo produzidos,
+
+833
+00:47:03,680 --> 00:47:04,680
+né, pela,
+
+834
+00:47:04,680 --> 00:47:05,680
+pela F,
+
+835
+00:47:05,680 --> 00:47:06,680
+e pelo índice,
+
+836
+00:47:06,680 --> 00:47:07,680
+pelo cheire,
+
+837
+00:47:07,680 --> 00:47:08,680
+eles são muito úteis,
+
+838
+00:47:08,680 --> 00:47:09,680
+e pra gente conseguir,
+
+839
+00:47:09,680 --> 00:47:10,680
+trazer,
+
+840
+00:47:10,680 --> 00:47:12,680
+estimar e feito de longo prazo,
+
+841
+00:47:12,680 --> 00:47:13,680
+pondado de conta prazo.
+
+842
+00:47:13,680 --> 00:47:14,680
+É,
+
+843
+00:47:14,680 --> 00:47:16,680
+Sua segunda pergunta do custo-benefício,
+
+844
+00:47:16,680 --> 00:47:17,680
+a diferença,
+
+845
+00:47:17,680 --> 00:47:18,680
+na verdade,
+
+846
+00:47:18,680 --> 00:47:19,680
+sem tendo as coisas,
+
+847
+00:47:19,680 --> 00:47:20,680
+uma que benefício é uma coisa que,
+
+848
+00:47:20,680 --> 00:47:21,680
+cada um,
+
+849
+00:47:21,680 --> 00:47:23,680
+tem vários definições de estintas,
+
+850
+00:47:23,680 --> 00:47:25,680
+são de benefícios que a disposição é um pagar.
+
+851
+00:47:25,680 --> 00:47:26,680
+Essa é a primeira diferença,
+
+852
+00:47:26,680 --> 00:47:27,680
+é,
+
+853
+00:47:27,680 --> 00:47:28,680
+mas de fato,
+
+854
+00:47:28,680 --> 00:47:29,680
+se definir o custo-benefício,
+
+855
+00:47:29,680 --> 00:47:31,680
+como a razão entre o benefício,
+
+856
+00:47:31,680 --> 00:47:33,680
+e o medido de disposição é um pagar,
+
+857
+00:47:33,680 --> 00:47:34,680
+vão ser,
+
+858
+00:47:34,680 --> 00:47:35,680
+vai ser a mesma coisa,
+
+859
+00:47:35,680 --> 00:47:37,680
+é,
+
+860
+00:47:37,680 --> 00:47:40,680
+duas políticas mudaram ao mesmo tempo, né,
+
+861
+00:47:40,680 --> 00:47:41,680
+a outra pergunta,
+
+862
+00:47:41,680 --> 00:47:42,680
+é,
+
+863
+00:47:42,680 --> 00:47:43,680
+e o,
+
+864
+00:47:43,680 --> 00:47:44,680
+assim,
+
+865
+00:47:44,680 --> 00:47:46,680
+tem duas coisas que vem na minha cabeça,
+
+866
+00:47:46,680 --> 00:47:47,680
+a primeira,
+
+867
+00:47:47,680 --> 00:47:48,680
+mas pra mim,
+
+868
+00:47:48,680 --> 00:47:49,680
+o principal sobre o seu pergunta,
+
+869
+00:47:49,680 --> 00:47:50,680
+é,
+
+870
+00:47:50,680 --> 00:47:51,680
+é uma,
+
+871
+00:47:51,680 --> 00:47:52,680
+é uma questão de identificar
+
+872
+00:47:52,680 --> 00:47:53,680
+mesmo assim,
+
+873
+00:47:53,680 --> 00:47:54,680
+porque,
+
+874
+00:47:54,680 --> 00:47:55,680
+se você tem uma,
+
+875
+00:47:55,680 --> 00:47:56,680
+por exemplo,
+
+876
+00:47:56,680 --> 00:47:57,680
+né,
+
+877
+00:47:57,680 --> 00:47:59,680
+o mundo da suedepecer junto com o bosso família,
+
+878
+00:47:59,680 --> 00:48:01,680
+você não vai conseguir calcular o MVPF separado
+
+879
+00:48:01,680 --> 00:48:02,680
+para os seus duas coisas,
+
+880
+00:48:02,680 --> 00:48:03,680
+a não sei que você coloca algumas
+
+881
+00:48:03,680 --> 00:48:04,680
+e pode estruturar isso.
+
+882
+00:48:04,680 --> 00:48:05,680
+É,
+
+883
+00:48:05,680 --> 00:48:06,680
+se vai calcular o MVPF,
+
+884
+00:48:06,680 --> 00:48:07,680
+da mudança conjunta,
+
+885
+00:48:07,680 --> 00:48:08,680
+né,
+
+886
+00:48:08,680 --> 00:48:09,680
+é isso que você consegue fazer
+
+887
+00:48:09,680 --> 00:48:10,680
+naquele momento.
+
+888
+00:48:10,680 --> 00:48:11,680
+É,
+
+889
+00:48:11,680 --> 00:48:12,680
+então assim,
+
+890
+00:48:12,680 --> 00:48:13,680
+a,
+
+891
+00:48:13,680 --> 00:48:15,680
+eu acho que,
+
+892
+00:48:15,680 --> 00:48:16,680
+tem,
+
+893
+00:48:16,680 --> 00:48:17,680
+tem todo uma questão,
+
+894
+00:48:17,680 --> 00:48:18,680
+é,
+
+895
+00:48:18,680 --> 00:48:19,680
+de que,
+
+896
+00:48:19,680 --> 00:48:20,680
+no geral,
+
+897
+00:48:20,680 --> 00:48:21,680
+que a gente quer,
+
+898
+00:48:21,680 --> 00:48:22,680
+se pode ser parada,
+
+899
+00:48:22,680 --> 00:48:23,680
+para a gente conseguir comparar
+
+900
+00:48:23,680 --> 00:48:25,680
+essas políticas e,
+
+901
+00:48:25,680 --> 00:48:26,680
+e,
+
+902
+00:48:26,680 --> 00:48:27,680
+e nesse mesmo quanto isso não é possível.
+
+903
+00:48:27,680 --> 00:48:28,680
+Se depende de pouco
+
+904
+00:48:28,680 --> 00:48:29,680
+da com uma reforma que foi implementada,
+
+905
+00:48:29,680 --> 00:48:30,680
+é,
+
+906
+00:48:30,680 --> 00:48:33,680
+sobre a disposição ao pagar de crianças,
+
+907
+00:48:33,680 --> 00:48:34,680
+eu,
+
+908
+00:48:34,680 --> 00:48:36,680
+eu concordo com o seu,
+
+909
+00:48:36,680 --> 00:48:37,680
+o seu crítico,
+
+910
+00:48:37,680 --> 00:48:38,680
+a gente,
+
+911
+00:48:38,680 --> 00:48:39,680
+no geral,
+
+912
+00:48:39,680 --> 00:48:40,680
+que em fase de,
+
+913
+00:48:40,680 --> 00:48:42,680
+de colocar criança,
+
+914
+00:48:42,680 --> 00:48:44,680
+não é,
+
+915
+00:48:44,680 --> 00:48:46,680
+em que acha público,
+
+916
+00:48:46,680 --> 00:48:47,680
+ou fazer,
+
+917
+00:48:47,680 --> 00:48:48,680
+fazer criança estudar, né,
+
+918
+00:48:48,680 --> 00:48:50,680
+na pra esse corraletal são os pais,
+
+919
+00:48:50,680 --> 00:48:52,900
+que não foi tomada por ela, que não foi tomada por os pais.
+
+920
+00:48:52,900 --> 00:48:56,400
+Eu vou falar o que que é feito, no gelo,
+
+921
+00:48:56,400 --> 00:48:59,400
+você trata de alguma coisa em perfeita, mas é feito até hoje, assim.
+
+922
+00:48:59,400 --> 00:49:03,600
+O que é feito aqui, as pessoas estimam um impacto dessas políticas
+
+923
+00:49:03,600 --> 00:49:08,640
+sobre a renda futuro dessas crianças e elas principam que o aumento da renda
+
+924
+00:49:08,640 --> 00:49:13,000
+ao longo do ciclo de vida, né, atrás de dar valor presente, é a disposição apagar.
+
+925
+00:49:13,000 --> 00:49:18,040
+Então, a ideia é que se eu participei de uma política do governo que me fez o
+
+926
+00:49:18,040 --> 00:49:23,920
+ciclo mais produtivo e ganhar essa lá 100 mil reais a mais por ano ao longo da minha vida.
+
+927
+00:49:23,920 --> 00:49:28,760
+O que eu estou disposto a pagar por essa política são 100 mil reais ao longo da minha vida,
+
+928
+00:49:28,760 --> 00:49:30,360
+trazidos a valor presente.
+
+929
+00:49:30,360 --> 00:49:37,960
+Isso significa que eu não tive nenhum benefício a mais do que o monetário dessa política,
+
+930
+00:49:37,960 --> 00:49:42,880
+mas eu também não tive nenhum custo a mais texto da mais coisa, meio que se cancelo,
+
+931
+00:49:42,880 --> 00:49:43,880
+nessa hipótese.
+
+932
+00:49:43,960 --> 00:49:48,160
+É isso que a feita hoje em dia, talvez tem como estivular isso, mas é dessa forma aqui,
+
+933
+00:49:48,160 --> 00:49:49,800
+ali atrás de outra vez, hoje em dia.
+
+934
+00:49:51,800 --> 00:49:52,800
+Eu acho que deu.
+
+935
+00:49:52,800 --> 00:49:56,640
+É, eu tenho que ver, eu tenho que ver, eu tenho que ver, eu tenho que ver, eu tenho que ver, eu tenho que ver.
+
+936
+00:49:56,640 --> 00:50:02,720
+Então, eu queria agradecer de novo, eu vou ter acertado com vídeo, eu vou adivar tudo que
+
+937
+00:50:02,720 --> 00:50:03,720
+está lá no reputivo.
+
+938
+00:50:03,720 --> 00:50:08,640
+A primeira ponte também, agradecer muito tempo da delas, também fez um dado de ter.
+
+939
+00:50:08,640 --> 00:50:14,040
+E aí que você vai acertar embaixo, e acho que isso é, só falar de que a gente
+
+940
+00:50:14,040 --> 00:50:18,240
+é promover um pouco esse seminário ao seminário que está promovendo regularmente no
+
+941
+00:50:18,240 --> 00:50:19,240
+vídeo de avaliação.
+
+942
+00:50:19,240 --> 00:50:24,960
+Então, a gente está tentando se encontrar toda a vez a cada 15 dias, que ainda não
+
+943
+00:50:24,960 --> 00:50:25,960
+existe.
+
+944
+00:50:25,960 --> 00:50:30,760
+Marela às vezes com o trabalho de nossos para conversar um pouco sobre abrimos passos
+
+945
+00:50:30,760 --> 00:50:32,000
+para falar de avaliação de mando.
+
+946
+00:50:32,000 --> 00:50:36,280
+Então, esse primeiro seminário do ano e passado carnaval, então, a gente não podia dar
+
+947
+00:50:36,280 --> 00:50:39,720
+berto de maneira melhor aí que eu pretendo ser do instro do ano, e dar delas, então,
+
+948
+00:50:39,720 --> 00:50:43,080
+eu queria agradecer mais uma vez e convidar vocês para acompanhar as próximas seminários,
+
+949
+00:50:43,080 --> 00:50:48,240
+também, a gente vai mandar a comunicação e manter a esta agenda de avaliação, nem sentido,
+
+950
+00:50:48,240 --> 00:50:49,240
+também.
+
+951
+00:50:54,960 --> 00:51:03,960
+Tchau, tchau, tchau.
+
